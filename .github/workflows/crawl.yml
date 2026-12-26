@@ -20,7 +20,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils unzip
       - run: |
           if [ -f BaghSearch_v56.zip ]; then
-            unzip -o BaghSearch_v56.zip "BaghSearch/spider.py" "BaghSearch/store.py" "BaghSearch/crawl_news.py" "BaghSearch/seeds.txt" -d /tmp/bagh
+            unzip -o BaghSearch_v56.zip "BaghSearch/*.py" "BaghSearch/seeds.txt" -d /tmp/bagh
             cp -n /tmp/bagh/BaghSearch/* . 2>/dev/null || true
           fi
       - run: python3 spider.py --pages 3000 --minutes 45 --export
