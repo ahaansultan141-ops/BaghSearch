@@ -1,0 +1,33 @@
+name: BaghSpider
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: '0 20 * * *'
+permissions:
+  contents: write
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: |
+            spider.sqlite
+            bagh.sqlite
+          key: spider-${{ github.run_id }}
+          restore-keys: spider-
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils unzip
+      - run: |
+          if [ -f BaghSearch_v56.zip ]; then
+            unzip -o BaghSearch_v56.zip "BaghSearch/spider.py" "BaghSearch/store.py" "BaghSearch/crawl_news.py" "BaghSearch/seeds.txt" -d /tmp/bagh
+            cp -n /tmp/bagh/BaghSearch/* . 2>/dev/null || true
+          fi
+      - run: python3 spider.py --pages 3000 --minutes 45 --export
+      - run: python3 crawl_news.py || true
+      - run: |
+          git config user.name baghbot
+          git config user.email bot@users.noreply.github.com
+          [ -f bagh_index.db ] && git add bagh_index.db
+          [ -f news.json ] && git add news.json
+          git diff --cached --quiet || (git commit -m "crawl update" && git push)
