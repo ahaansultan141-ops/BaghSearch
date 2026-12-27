@@ -1,0 +1,56 @@
+name: BaghSpider
+
+on:
+  push:
+    branches: [main]
+    paths: ['BaghSearch_v*.zip', '.github/workflows/crawl.yml']
+  schedule:
+    - cron: '0 3 * * *'   # বাংলাদেশ সময় সকাল ৯টা
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: baghspider
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PIPI_DATA: ${{ github.workspace }}/PIPI_DATA
+      EXPORT_LIMIT: '10000'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/cache@v4
+        with:
+          path: PIPI_DATA
+          key: pipi-data-${{ github.run_id }}
+          restore-keys: pipi-data-
+
+      - name: Unpack, crawl, save
+        run: |
+          count() { python3 -c 'import sys,json; f=sys.argv[1]; print(len(json.load(open(f))) if f.endswith(".json") else sum(1 for _ in open(f,encoding="utf-8")))' "$1" 2>/dev/null || echo 0; }
+          snap() { mkdir -p /tmp/old; cp bagh_index.db media.json /tmp/old/; }
+          # নতুন ফাইল ১০%-এর বেশি ছোট হলে আগেরটা রাখে
+          keep() { for f in bagh_index.db media.json; do if [ "$(count $f)" -lt "$(( $(count /tmp/old/$f) * 9 / 10 ))" ]; then cp /tmp/old/$f $f; fi; done; }
+
+          rm -rf github BaghSearch_v56.zip   # পুরোনো, অকেজো ফাইল
+          z=$(ls BaghSearch_v*.zip 2>/dev/null | sort -V | tail -1)
+          v=${z#BaghSearch_v}; v=${v%.zip}
+          if [ -n "$z" ] && [ "$v" -ge 76 ]; then
+            snap; unzip -o "$z"; keep; rm -f BaghSearch_v*.zip
+          fi
+
+          snap
+          (cd crawler && timeout -s INT 25m python3 pipilika.py once) || [ $? -eq 124 ]
+          keep
+          echo "পেজ: $(count /tmp/old/bagh_index.db) -> $(count bagh_index.db)"
+
+      - name: Commit
+        run: |
+          git config user.name baghbot
+          git config user.email baghbot@users.noreply.github.com
+          git add -A -- ':!PIPI_DATA'
+          git diff --staged --quiet || { git commit -m "crawl update"; git push; }
