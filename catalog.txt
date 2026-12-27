@@ -1,0 +1,2473 @@
+# ════════════════════════════════════════════════════════════════════
+# বাঘ-সার্চ ক্যাটালগ (catalog.txt) — পরে আরো তালিকা এখানে হুবহু পেস্ট করলেই হয়।
+#   ## শিরোনাম {ধরন}       নতুন সেকশন। ধরন (ঐচ্ছিক): tv · person · place · org · shop · gen (ডিফল্ট gen)
+#   - নাম                    একটা আইটেম (চাপলে সার্চ হয়)
+#   - নাম | https://লিংক     + অফিসিয়াল সাইট
+#   - নাম | উপনাম১, উপনাম২   + অন্য নাম/বানান (চিটাগাং, Chattogram…) — একই জিনিস বুঝবে
+#   - বিষয় - ক, খ, গ        গ্রুপ: "বিষয় ক", "বিষয় খ"… আলাদা চিপ হয়
+# কেউ আইটেমের নাম হুবহু (বা নামসহ বাক্য) লিখলে সার্চের উপরে "সব চয়েস" কার্ড আসে — ওয়েবসাইট, ইউটিউব, ফেসবুক, অ্যাপ…
+# ════════════════════════════════════════════════════════════════════
+
+## ১. AI থেকে তথ্য
+- বাংলা উইকিপিডিয়া | https://bn.wikipedia.org
+- ইংরেজি উইকিপিডিয়া | https://en.wikipedia.org
+- উইকিডাটা | https://www.wikidata.org
+- OpenAI - ChatGPT পাবলিক তথ্য
+- Google Gemini পাবলিক তথ্য
+- Perplexity AI | https://www.perplexity.ai
+- Puter AI | https://puter.com
+- তোমার নিজের ওপ্রেক্স বিডি মডেল - Qwen2.5-0.5B
+- Hugging Face - ওপেন মডেল | https://huggingface.co
+
+## ২ক. সোশ্যাল মিডিয়া — ফেসবুক পরিবার
+- ফেসবুক পেজ
+- ফেসবুক গ্রুপ
+- ফেসবুক প্রোফাইল
+- ফেসবুক রিলস
+- ফেসবুক ভিডিও
+- মেসেঞ্জার চ্যানেল
+
+## ২খ. সোশ্যাল মিডিয়া — ইউটিউব
+- ইউটিউব চ্যানেল
+- ইউটিউব ভিডিও
+- ইউটিউব শর্টস
+- ইউটিউব লাইভ
+- ইউটিউব কমিউনিটি পোস্ট
+
+## ২গ. সোশ্যাল মিডিয়া — টিকটক
+- টিকটক প্রোফাইল
+- টিকটক ভিডিও
+- টিকটক লাইভ
+
+## ২ঘ. সোশ্যাল মিডিয়া — ইনস্টাগ্রাম
+- ইনস্টাগ্রাম প্রোফাইল
+- ইনস্টাগ্রাম রিলস
+- ইনস্টাগ্রাম পোস্ট
+- ইনস্টাগ্রাম স্টোরি
+
+## ২ঙ. সোশ্যাল মিডিয়া — আরো
+- X / টুইটার | https://x.com
+- Threads
+- LinkedIn পেজ | https://www.linkedin.com
+- Pinterest | https://www.pinterest.com
+- Snapchat | https://www.snapchat.com
+- Telegram চ্যানেল / গ্রুপ
+- WhatsApp চ্যানেল
+- Discord সার্ভার | https://discord.com
+- Reddit | https://www.reddit.com
+- Quora | https://www.quora.com
+
+## ৩. অ্যাপ স্টোর
+- Google Play Store অ্যাপ | https://play.google.com/store
+- Apple App Store অ্যাপ | https://apps.apple.com
+- অ্যাপের রেটিং, রিভিউ, ডাউনলোড সংখ্যা
+
+## ৪. নিউজ আর টিভি - বাংলাদেশ {tv}
+- যমুনা টেলিভিশন | যমুনা টিভি, Jamuna TV, Jamuna Television, jamuna tv | https://jamuna.tv
+- প্রথম আলো | Prothom Alo | https://www.prothomalo.com
+- কালের কণ্ঠ | Kaler Kantho | https://www.kalerkantho.com
+- সময় টিভি | Somoy TV, Somoy News | https://www.somoynews.tv
+- চ্যানেল ২৪ | Channel 24
+- NTV | এনটিভি | https://www.ntvbd.com
+- ATN News | এটিএন নিউজ
+- Independent TV | ইন্ডিপেন্ডেন্ট টিভি
+- BBC বাংলা | BBC Bangla | https://www.bbc.com/bengali
+- VOA বাংলা | VOA Bangla | https://www.voabangla.com
+- Daily Star | ডেইলি স্টার | https://www.thedailystar.net
+- Prothom Alo English | https://en.prothomalo.com
+- BDNews24 | বিডিনিউজ২৪ | https://bdnews24.com
+- Bangla Tribune | বাংলা ট্রিবিউন | https://www.banglatribune.com
+- Jugantor | যুগান্তর | https://www.jugantor.com
+- Ittefaq | ইত্তেফাক | https://www.ittefaq.com.bd
+- Samakal | সমকাল | https://samakal.com
+- Manab Zamin | মানবজমিন | https://mzamin.com
+
+## ৫. নিউজ আর টিভি - ইন্টারন্যাশনাল {tv}
+- BBC News | https://www.bbc.com/news
+- CNN | https://www.cnn.com
+- Al Jazeera | আল জাজিরা | https://www.aljazeera.com
+- Reuters | https://www.reuters.com
+- AP News | https://apnews.com
+- NDTV | https://www.ndtv.com
+- Geo News | https://www.geo.tv
+- ARY News | https://arynews.tv
+
+## ৬. সরকারি আর অফিসিয়াল {org}
+- data.gov.bd | https://data.gov.bd
+- bangladesh.gov.bd | https://bangladesh.gov.bd
+- জেলা পোর্টাল - চট্টগ্রাম, ঢাকা, সিলেট, খুলনা, রাজশাহী, বরিশাল, রংপুর, ময়মনসিংহ
+- পাসপোর্ট অফিস | https://www.epassport.gov.bd
+- BRTA | বিআরটিএ | https://www.brta.gov.bd
+- NID - নির্বাচন কমিশন | https://www.ecs.gov.bd
+- শিক্ষা বোর্ড - ঢাকা, চট্টগ্রাম, সিলেট, সব বোর্ড
+- বিশ্ববিদ্যালয় - ঢাকা বিশ্ববিদ্যালয়, SUST, BUET, চট্টগ্রাম বিশ্ববিদ্যালয়
+
+## ৭. শপিং আর দাম {shop}
+- Daraz | দারাজ | https://www.daraz.com.bd
+- Evaly
+- Star Tech | স্টার টেক | https://www.startech.com.bd
+- Ryans Computer | https://www.ryans.com
+- Pickaboo | https://www.pickaboo.com
+- AjkerDeal
+- Bikroy.com | বিক্রয়.কম | https://bikroy.com
+- Chaldal | চালডাল | https://chaldal.com
+- Foodpanda | ফুডপান্ডা | https://www.foodpanda.com.bd
+- Pathao Food
+- Amazon | https://www.amazon.com
+- AliExpress | https://www.aliexpress.com
+
+## ৮. খেলা
+- Cricbuzz | https://www.cricbuzz.com
+- ESPN Cricinfo | https://www.espncricinfo.com
+- SofaScore | https://www.sofascore.com
+- FlashScore | https://www.flashscore.com
+- FIFA | https://www.fifa.com
+- ICC | https://www.icc-cricket.com
+- BCB - বাংলাদেশ ক্রিকেট বোর্ড
+
+## ৯. সিনেমা আর গান
+- YouTube Music | https://music.youtube.com
+- Spotify | https://open.spotify.com
+- JioSaavn | https://www.jiosaavn.com
+- Hoichoi | হইচই | https://www.hoichoi.tv
+- Chorki | চরকি | https://www.chorki.com
+- Bongo BD
+- Netflix | https://www.netflix.com
+- IMDb | https://www.imdb.com
+- Rotten Tomatoes | https://www.rottentomatoes.com
+
+## ১০. ম্যাপ আর জায়গা
+- Google Maps | https://www.google.com/maps
+- OpenStreetMap | https://www.openstreetmap.org
+- বাংলাদেশের সব হোটেল, রেস্টুরেন্ট, হাসপাতাল, স্কুল, মসজিদ, মন্দির
+- বাস, ট্রেন, লঞ্চের সময়সূচি
+
+## ১১. ব্যাংক আর টাকা {org}
+- বিকাশ | bKash | https://www.bkash.com
+- নগদ | Nagad | https://nagad.com.bd
+- রকেট
+- উপায়
+- ডাচ বাংলা ব্যাংক | Dutch-Bangla Bank | https://www.dutchbanglabank.com
+- ইসলামী ব্যাংক | Islami Bank | https://www.islamibankbd.com
+- সোনালী ব্যাংক | Sonali Bank | https://sonalibank.com.bd
+- ব্র্যাক ব্যাংক | BRAC Bank | https://www.bracbank.com
+- ডলার রেট - আজকের ডলার, ইউরো, রিয়াল, দিরহাম
+- সোনার দাম - আজকের ২২ ক্যারেট, ২১ ক্যারেট
+- শেয়ার বাজার - DSE, CSE
+
+## ১২. চাকরি আর পড়াশোনা
+- Bdjobs.com | https://www.bdjobs.com
+- Chakri.com | https://www.chakri.com
+- LinkedIn Jobs | https://www.linkedin.com/jobs
+- সরকারি চাকরির নোটিশ - PSC, NTRCA, ব্যাংক, পুলিশ, সেনাবাহিনী
+- স্কুল-কলেজের রেজাল্ট - SSC, HSC
+- ভর্তি তথ্য - ঢাকা বিশ্ববিদ্যালয়, BUET, মেডিকেল, নার্সিং
+- বিদেশে পড়াশোনা - IELTS, TOEFL, ভিসা তথ্য
+- টিউশন - চট্টগ্রামে টিউশন, ঢাকায় টিউশন
+
+## ১৩. স্বাস্থ্য
+- হাসপাতাল - চট্টগ্রাম মেডিকেল, ঢাকা মেডিকেল, Apollo, Square, Evercare
+- ডাক্তারের লিস্ট - চট্টগ্রামে কোন ডাক্তার কই বসে
+- ঔষধের দাম - Napa, Seclo, Fexo
+- ফার্মেসি - লাজ ফার্মা, মডার্ন ফার্মেসি
+- ব্লাড ডোনার গ্রুপ - ফেসবুক গ্রুপ, B+ , O+
+
+## ১৪. খাবার আর রেস্টুরেন্ট
+- কাচ্চি ভাই
+- সুলতান'স ডাইন
+- বার্গার কিং
+- KFC, Pizza Hut, Domino's
+- চট্টগ্রামের মেজবান, কালা ভুনা, বিরিয়ানি
+- ফুড রিভিউ - ইউটিউব, টিকটক রিভিউ
+- রেসিপি - বাংলা রেসিপি, ইউটিউব রেসিপি
+
+## ১৫. ভ্রমণ
+- কক্সবাজার হোটেল, সেন্টমার্টিন জাহাজ
+- সাজেক, বান্দরবান, রাঙামাটি
+- সিলেট - জাফলং, লালাখাল
+- সুন্দরবন ট্যুর
+- বিদেশ ট্যুর - দুবাই ভিসা, মালয়েশিয়া ভিসা, থাইল্যান্ড ভিসা, ইন্ডিয়া ভিসা
+- বিমানের টিকেট - US Bangla, Novoair, Biman
+- ট্রেনের টিকেট - ঢাকা-চট্টগ্রাম ট্রেনের সময়
+- বাসের টিকেট - সৌদিয়া, গ্রিন লাইন, শ্যামলী
+
+## ১৬. গেম আর টেক
+- GTA VI, GTA V, Free Fire, PUBG, eFootball
+- PlayStation, Xbox, PC গেমের দাম
+- মোবাইলের দাম - Samsung, iPhone, Xiaomi, Realme, Vivo
+- কম্পিউটারের দাম - ল্যাপটপ, মনিটর, গ্রাফিক্স কার্ড
+- AI টুল - ChatGPT, Gemini, Midjourney, Suno AI
+- সফটওয়্যার - CapCut, Canva, Photoshop
+
+## ১৭. ধর্ম
+- ইসলাম - নামাজের সময় চট্টগ্রাম, ঢাকা, রোজার সময়সূচি, হজ্জের খবর
+- হিন্দু - পূজার সময়, মন্দিরের লিস্ট
+- বৌদ্ধ - বৌদ্ধ মন্দির
+- খ্রিস্টান - চার্চ
+- ওয়াজ, মাহফিল - আজ কোথায় ওয়াজ
+- কোরআন, হাদিস - বাংলা অনুবাদ
+
+## ১৮. খেলার চয়েস আরো
+- বাংলাদেশ ক্রিকেট টিম - সাকিব, তামিম, মুশফিক
+- ফুটবল - মেসি, রোনালদো, নেইমার, বাংলাদেশ ফুটবল টিম
+- আইপিএল, বিপিএল, বিশ্বকাপ
+- লাইভ স্কোর
+
+## ১৯. সরকারি সেবা {org}
+- জন্ম নিবন্ধন
+- NID কার্ড - নতুন, সংশোধন, হারাই গেলে
+- পাসপোর্ট - নতুন, রিনিউ, ফি কত
+- ড্রাইভিং লাইসেন্স
+- জমির খতিয়ান, পর্চা
+- বিদ্যুৎ বিল - BPDB, DESCO
+- গ্যাস বিল - কর্ণফুলী গ্যাস
+
+## ২০. লাইফস্টাইল
+- ফ্যাশন - Aarong, Yellow, Sailor, Infinity
+- বিউটি - পার্লার, সেলুন চট্টগ্রামে
+- বিয়ে - কমিউনিটি সেন্টার, ফটোগ্রাফার
+- বাসা ভাড়া - চট্টগ্রামে বাসা ভাড়া, ঢাকায় ফ্ল্যাট
+- গাড়ি ভাড়া - উবার, পাঠাও, CNG ভাড়া
+- কুরিয়ার - সুন্দরবন, SA পরিবহন, Pathao Courier
+
+## ২১. আবহাওয়া
+- আজকের আবহাওয়া চট্টগ্রাম
+- আজকের আবহাওয়া ঢাকা
+- কালকের আবহাওয়া
+- বৃষ্টি হবে কিনা
+- তাপমাত্রা
+- ঘূর্ণিঝড়ের খবর
+
+## ২২. লটারি / কুইজ
+- কুইজ খেলা
+- পুরস্কার
+- লটারি রেজাল্ট
+- ভাগ্য পরীক্ষা
+
+## ২৩. জোকস / মিম
+- বাংলা মিম
+- ফানি ভিডিও
+- ফানি ছবি
+- জোকস
+
+## ২৪. কবিতা / গল্প
+- রবীন্দ্রনাথ ঠাকুর
+- কাজী নজরুল ইসলাম
+- হুমায়ূন আহমেদ
+- জসীমউদ্দীন
+- সুকান্ত ভট্টাচার্য
+- বাংলা গল্প
+- বাংলা কবিতা
+
+## ২৫. ইতিহাস
+- মুক্তিযুদ্ধ ১৯৭১
+- ভাষা আন্দোলন ১৯৫২
+- চট্টগ্রামের ইতিহাস
+- বাংলাদেশের ইতিহাস
+- বঙ্গবন্ধু শেখ মুজিবুর রহমান
+- জিয়াউর রহমান
+
+## ২৬. আইন
+- থানার নম্বর চট্টগ্রাম
+- থানার নম্বর ঢাকা
+- উকিলের লিস্ট
+- মামলার তথ্য
+- আইনি পরামর্শ
+
+## ২৭. পশু
+- গরুর হাট চট্টগ্রাম
+- বিড়ালের হাসপাতাল
+- কুকুরের দোকান
+- পাখির দোকান
+- মাছের দোকান
+- গরুর খামার
+
+## ২৮. গাছ / কৃষি
+- ধানের দাম
+- সারের দাম
+- মাছের দাম বাজারে
+- সবজির দাম
+- গাছের নার্সারি
+- কৃষি পরামর্শ
+
+## ২৯. ইভেন্ট
+- আজ চট্টগ্রামে মেলা
+- আজ ঢাকায় কনসার্ট
+- বিয়ের অনুষ্ঠান হল
+- ক্রিকেট খেলা কখন
+- ফুটবল খেলা কখন
+
+## ৩০. ইমার্জেন্সি
+- ফায়ার সার্ভিস 999
+- অ্যাম্বুলেন্স চট্টগ্রাম
+- অ্যাম্বুলেন্স ঢাকা
+- পুলিশ 999
+- হাসপাতাল জরুরি নম্বর
+- ব্লাড ডোনার
+
+## ৩১. AI টুল
+- ChatGPT | https://chatgpt.com
+- Gemini | https://gemini.google.com
+- Meta AI | https://www.meta.ai
+- Claude | https://claude.ai
+- Perplexity | https://www.perplexity.ai
+- Midjourney ছবি বানানো
+- Suno AI গান বানানো
+- CapCut AI
+- Canva AI
+- ওপ্রেক্স বিডি
+
+## ৩২. ক্রিপ্টো / ফরেক্স
+- Bitcoin দাম আজ
+- USDT দাম
+- Binance | https://www.binance.com
+- Pi Network
+- Forex Trading
+- Dollar Rate আজ
+
+## ৩৩. অনলাইন ইনকাম
+- ফ্রিল্যান্সিং - Fiverr, Upwork
+- ইউটিউব থেকে ইনকাম
+- টিকটক থেকে ইনকাম
+- ফেসবুক মনিটাইজেশন
+- ক্যাপকাট টেমপ্লেট বিক্রি
+- AI দিয়ে ইনকাম
+
+## ৩৪. ই-কমার্স / ড্রপশিপিং {shop}
+- Daraz Seller
+- Shopify | https://www.shopify.com
+- Facebook Shop
+- TikTok Shop
+- Amazon Dropshipping
+
+## ৩৫. স্মার্ট ডিভাইস
+- iPhone 17 দাম
+- Samsung S26 দাম
+- Smart Watch
+- AirPods
+- Drone দাম
+- CCTV ক্যামেরা
+- Smart TV
+
+## ৩৬. ইলেকট্রিক গাড়ি / বাইক
+- Tesla | https://www.tesla.com
+- BYD গাড়ি
+- Walton E-Bike
+- ইলেকট্রিক স্কুটি দাম
+- চার্জিং স্টেশন চট্টগ্রাম
+
+## ৩৭. গেমিং মডার্ন
+- GTA VI
+- GTA V
+- Free Fire Max
+- PUBG Mobile
+- eFootball 2026
+- Valorant
+- Minecraft | https://www.minecraft.net
+- Roblox | https://www.roblox.com
+- PS5 দাম
+- Gaming PC দাম
+
+## ৩৮. OTT / স্ট্রিমিং
+- Netflix | https://www.netflix.com
+- Hoichoi | হইচই | https://www.hoichoi.tv
+- Chorki | চরকি | https://www.chorki.com
+- Disney+ Hotstar
+- YouTube Premium দাম
+- Spotify Premium দাম
+
+## ৩৯. সোশ্যাল ট্রেন্ড
+- ভাইরাল টিকটক
+- ভাইরাল রিলস
+- ট্রেন্ডিং মিম
+- ট্রেন্ডিং গান
+- ট্রেন্ডিং হ্যাশট্যাগ
+
+## ৪০. ফুড ট্রেন্ড
+- ভাইরাল খাবার চট্টগ্রাম
+- কোরিয়ান খাবার
+- মোমো
+- বার্গার চ্যালেঞ্জ
+- ফুড ভ্লগার
+
+## ৪১. ফ্যাশন মডার্ন
+- Street Fashion
+- Oversized T-Shirt
+- Sneakers - Nike, Adidas
+- Thrift Shop চট্টগ্রাম
+- Hijab Fashion
+
+## ৪২. বিউটি মডার্ন
+- Korean Skincare
+- Makeup Tutorial
+- Hair Style ছেলে
+- Hair Style মেয়ে
+- Nail Art
+
+## ৪৩. ফিটনেস মডার্ন
+- Gym চট্টগ্রাম
+- Yoga
+- Diet Chart
+- Home Workout
+- Protein Powder দাম
+
+## ৪৪. টেক নিউজ
+- iPhone নতুন মডেল
+- Samsung নতুন মডেল
+- AI নিউজ
+- SpaceX / NASA নিউজ
+- Elon Musk
+
+## ৪৫. মেটাভার্স / VR
+- Meta Quest
+- VR Game
+- Virtual Tour কক্সবাজার
+- 360 ভিডিও
+
+## ৪৬. অনলাইন ক্লাস
+- 10 Minute School | https://10minuteschool.com
+- IELTS অনলাইন ক্লাস
+- কোডিং শেখা - Python, JavaScript
+- ভিডিও এডিটিং শেখা
+- গ্রাফিক ডিজাইন শেখা
+
+## ৪৭. ডেলিভারি অ্যাপ {shop}
+- Foodpanda | ফুডপান্ডা | https://www.foodpanda.com.bd
+- Pathao Food
+- HungryNaki
+- Daraz Mart
+- Chaldal | চালডাল | https://chaldal.com
+
+## ৪৮. রাইড শেয়ারিং
+- Pathao Bike
+- Uber | https://www.uber.com
+- InDrive | https://indrive.com
+- CNG ভাড়া চট্টগ্রাম
+
+## ৪৯. ডিজিটাল সেবা
+- বিকাশ অফার
+- নগদ অফার
+- মোবাইল রিচার্জ অফার
+- ইন্টারনেট প্যাকেজ - GP, Robi, Banglalink, Airtel
+- WiFi প্যাকেজ চট্টগ্রাম
+
+## ৫০. জেন-জি লাইফ
+- Study Vlog
+- Daily Vlog
+- Podcast বাংলা
+- Motivational Video
+- Relationship Advice
+- Glow Up Tips
+
+## ৫১. পাসপোর্ট অফিস - বাস্তব {org}
+- Chattogram Passport Office - Panchlaish
+- Dhaka Passport Office - Agargaon
+- Sylhet Passport Office
+- e-Passport Fee
+- e-Passport Status Check
+
+## ৫২. BRTA - বাস্তব {org}
+- BRTA Chattogram - Halishahar
+- BRTA Dhaka - Mirpur
+- Driving License - Learner, Smart Card
+- Vehicle Registration
+- Fitness Certificate
+
+## ৫৩. NID সেবা - বাস্তব {org}
+- NID New Registration
+- NID Correction
+- NID Lost - Reissue
+- Election Commission Office Chattogram
+
+## ৫৪. জন্ম নিবন্ধন - বাস্তব {org}
+- Chattogram City Corporation - Ward Office
+- Union Parishad Office
+- Birth Certificate Online Check
+
+## ৫৫. ভূমি / জমি - বাস্তব {org}
+- Chattogram Land Office - Khatian, Porcha
+- AC Land Office
+- Mutation - Namjari
+- E-Porcha - land.gov.bd | https://land.gov.bd
+
+## ৫৬. বিদ্যুৎ বিল - বাস্তব {org}
+- BPDB Chattogram
+- PDB Prepaid Meter Recharge
+- DESCO Dhaka
+- DPDC Dhaka
+
+## ৫৭. গ্যাস / পানি - বাস্তব {org}
+- Karnaphuli Gas Distribution - KGDCL Chattogram
+- Titas Gas Dhaka
+- WASA Chattogram
+- WASA Dhaka
+
+## ৫৮. ফায়ার সার্ভিস - বাস্তব {org}
+- Fire Service Chattogram - Agrabad, Nandankanan
+- Fire Service Dhaka - Mirpur, Tejgaon
+- Emergency 999
+
+## ৫৯. থানা - চট্টগ্রাম বাস্তব {org}
+- Kotwali Thana
+- Panchlaish Thana
+- Double Mooring Thana
+- Halishahar Thana
+- Khulshi Thana
+- Bayezid Thana
+- Chandgaon Thana
+- Bakalia Thana
+
+## ৬০. থানা - ঢাকা বাস্তব {org}
+- Dhanmondi Thana
+- Mirpur Thana
+- Uttara Thana
+- Gulshan Thana
+- Motijheel Thana
+- Tejgaon Thana
+
+## ৬১. স্কুল - চট্টগ্রাম বাস্তব {org}
+- Chattogram Collegiate School
+- Govt. Laboratory School Chattogram
+- Dr. Khastagir Govt. Girls High School
+- Chattogram Cantonment Public College
+- Ispahani Public School and College
+
+## ৬২. স্কুল - ঢাকা বাস্তব {org}
+- Viqarunnisa Noon School
+- Holy Cross Girls High School
+- Dhaka Residential Model College
+- Rajuk Uttara Model College
+- Ideal School and College
+
+## ৬৩. কলেজ - বাস্তব {org}
+- Chattogram College
+- Govt. Hazi Mohammad Mohsin College Chattogram
+- Dhaka College
+- Notre Dame College Dhaka
+- Chittagong Cantonment Public College
+
+## ৬৪. মাদ্রাসা - বাস্তব {org}
+- Jamiatul Falah Mosque Madrasa Chattogram
+- Darul Ma'arif Al-Islamia Chattogram
+- Al-Jamiatul Ahlia Darul Ulum Moinul Islam Hathazari
+
+## ৬৫. মসজিদ - চট্টগ্রাম বাস্তব {org}
+- Jamiatul Falah Mosque - WASA More
+- Andarkilla Shahi Jame Mosque
+- Baitul Falah Mosque
+- Chandanpura Mosque
+
+## ৬৬. মন্দির - বাস্তব {org}
+- Dhakeshwari Temple Dhaka
+- Chatteshwari Temple Chattogram
+- Kaibalyadham Temple Chattogram
+- ISKCON Temple - Swamibag, Dhaka
+
+## ৬৭. চার্চ - বাস্তব {org}
+- St. Mary's Cathedral Dhaka
+- Holy Rosary Church Tejgaon
+- Chattogram Catholic Church - Patherghata
+
+## ৬৮. বাজার - চট্টগ্রাম বাস্তব {shop}
+- New Market - Reazuddin Bazar
+- GEC Circle Market
+- Teribazar - Kaporer Bazar
+- Chawkbazar - Bazar
+- Kazir Dewri Bazar
+
+## ৬৯. বাজার - ঢাকা বাস্তব {shop}
+- New Market Dhaka
+- Karwan Bazar
+- Bashundhara City
+- Baitul Mukarram Market
+- Chadni Chawk Market
+
+# ── নিচের দুটো সেকশন ডকের উদাহরণ (শাকিব খান, চট্টগ্রাম) থেকে: এগুলোতেই "সব চয়েস" কার্ডের মানুষ/জায়গা ধরন কাজ করে ──
+## ★ জনপ্রিয় মানুষ {person}
+- শাকিব খান | Shakib Khan
+- সাকিব আল হাসান | Shakib Al Hasan
+- তামিম ইকবাল | Tamim Iqbal
+- মুশফিকুর রহিম | Mushfiqur Rahim
+- মেসি | Messi, Lionel Messi
+- রোনালদো | Ronaldo, Cristiano Ronaldo
+- নেইমার | Neymar
+- রবীন্দ্রনাথ ঠাকুর | Rabindranath Tagore
+- কাজী নজরুল ইসলাম | Kazi Nazrul Islam
+- হুমায়ূন আহমেদ | Humayun Ahmed
+- জসীমউদ্দীন | Jasimuddin
+- সুকান্ত ভট্টাচার্য | Sukanta Bhattacharya
+- বঙ্গবন্ধু শেখ মুজিবুর রহমান | Sheikh Mujibur Rahman
+- জিয়াউর রহমান | Ziaur Rahman
+- ইলন মাস্ক | Elon Musk
+
+## ★ শহর আর ঘোরার জায়গা {place}
+- চট্টগ্রাম | চিটাগাং, চিটাগং, Chattogram, Chittagong
+- ঢাকা | Dhaka, Dacca
+- সিলেট | Sylhet
+- খুলনা | Khulna
+- রাজশাহী | Rajshahi
+- বরিশাল | Barisal, Barishal
+- রংপুর | Rangpur
+- ময়মনসিংহ | Mymensingh
+- কক্সবাজার | Cox's Bazar, Coxs Bazar
+- সাজেক | Sajek
+- বান্দরবান | Bandarban
+- রাঙামাটি | Rangamati
+- সেন্টমার্টিন | St Martin, Saint Martin
+- সুন্দরবন | Sundarbans
+- জাফলং | Jaflong
+- লালাখাল | Lalakhal
+
+## ৭০. সুপার শপ - বাস্তব {shop}
+- Agora - Chattogram, Dhaka
+- Meena Bazar
+- Shwapno
+- Unimart Dhaka
+- Daily Shopping Chattogram
+
+## ৭১. ফার্মেসি - বাস্তব {org}
+- Lazz Pharma
+- Tamanna Pharmacy Chattogram
+- Model Pharmacy Dhaka
+- Ibn Sina Pharmacy
+
+## ৭২. ডায়াগনস্টিক - বাস্তব {org}
+- Popular Diagnostic Centre Chattogram
+- Chevron Clinical Laboratory Chattogram
+- Epic Health Care Chattogram
+- Ibn Sina Diagnostic Dhaka
+- LabAid Diagnostic Dhaka
+
+## ৭৩. চক্ষু হাসপাতাল - বাস্তব {org}
+- Chattogram Eye Infirmary - Pahartali
+- Islamia Eye Hospital Dhaka
+- Vision Eye Hospital Chattogram
+
+## ৭৪. ডেন্টাল - বাস্তব {org}
+- Chattogram Dental College
+- Dhaka Dental College
+- Apollo Dental Chattogram
+
+## ৭৫. পশু হাসপাতাল - বাস্তব {org}
+- Chattogram Veterinary Hospital - Pahartali
+- Central Veterinary Hospital Dhaka - Fulbaria
+
+## ৭৬. পার্ক - বাস্তব {spot}
+- Foy's Lake Chattogram
+- Patenga Sea Beach
+- Karnaphuli River Park
+- CRB - Central Railway Building Chattogram
+- Jatisongho Park Chattogram
+- Ramna Park Dhaka
+- Hatirjheel Dhaka
+- Suhrawardy Udyan Dhaka
+
+## ৭৭. জাদুঘর - বাস্তব {spot}
+- Chattogram Ethnological Museum - Agrabad
+- Bangladesh National Museum Dhaka
+- Liberation War Museum Dhaka
+- Zia Memorial Museum Chattogram
+
+## ৭৮. স্টেডিয়াম - বাস্তব {spot}
+- Zahur Ahmed Chowdhury Stadium Chattogram
+- Sher-e-Bangla National Stadium Mirpur
+- MA Aziz Stadium Chattogram
+- Bir Shreshtha Shaheed Sepoy Mohammad Mostafa Kamal Stadium Dhaka
+
+## ৭৯. সিনেমা হল - বাস্তব {spot}
+- Star Cineplex - Bashundhara, Chattogram - Bali Arcade
+- Blockbuster Cinemas - Jamuna Future Park
+- Silver Screen Chattogram
+- Modhumita Cinema Hall Dhaka
+
+## ৮০. লাইব্রেরি - বাস্তব {org}
+- Central Public Library Dhaka - Shahbag
+- Chattogram Divisional Public Library - KC Dey Road
+- Bishwo Shahitto Kendro Dhaka
+
+## ৮১. পোস্ট অফিস - বাস্তব {org}
+- GPO Chattogram - Kotwali
+- GPO Dhaka - Gulistan
+- EMS - International Post
+
+## ৮২. ব্যাংক বুথ - বাস্তব {org}
+- Dutch Bangla ATM Booth
+- BRAC Bank ATM
+- Islami Bank ATM
+- City Bank ATM
+
+## ৮৩. মোবাইল সার্ভিসিং - বাস্তব {spot}
+- Bashundhara City - Mobile Market Dhaka
+- New Market Chattogram - Mobile Market
+- Finlay Square Chattogram - Mobile Market
+- Sanmar Ocean City - Mobile Market
+
+## ৮৪. কম্পিউটার মার্কেট - বাস্তব {shop}
+- IDB Bhaban Dhaka - BCS Computer City
+- Star Tech - Chattogram - GEC, Agrabad
+- Ryans - Chattogram - GEC
+- Unicorn Computer - Chattogram
+
+## ৮৫. গাড়ির শোরুম - বাস্তব {shop}
+- Navana Toyota - Dhaka, Chattogram
+- Runner Automobiles
+- Rangs Motors
+- Uttara Motors
+
+## ৮৬. বাইকের শোরুম - বাস্তব {shop}
+- Yamaha Showroom Chattogram
+- Honda Showroom Chattogram
+- Suzuki Showroom Chattogram
+- Bajaj Showroom Chattogram
+
+## ৮৭. ফার্নিচার - বাস্তব {shop}
+- Otobi
+- Hatil
+- Partex Furniture
+- Akhtar Furnishers Chattogram
+- Nadia Furniture Chattogram
+
+## ৮৮. জুয়েলারি - বাস্তব {shop}
+- Apan Jewellers Dhaka
+- Jarwa House Dhaka
+- Venus Jewellers Chattogram
+- New Market Jewellery Shop Chattogram
+
+## ৮৯. টেইলার্স - বাস্তব {shop}
+- Top Ten Tailors Dhaka
+- Fit Elegance Dhaka
+- Chattogram Tailors - New Market
+
+## ৯০. বিউটি পার্লার - বাস্তব {shop}
+- Persona - Dhaka, Chattogram
+- Farzana Shakil's Makeover Salon Dhaka
+- La Belle Chattogram
+
+## ৯১. সেলুন - বাস্তব {shop}
+- Gentle Park Salon Chattogram
+- Cuts and Colors Chattogram
+- Barber Shop - GEC Chattogram
+
+## ৯২. জিম - বাস্তব {org}
+- Fitness Plus Chattogram - GEC
+- Muscle Factory Chattogram
+- Bodyline Fitness Chattogram
+- Fitness One Dhaka
+
+## ৯৩. সুইমিং পুল - বাস্তব {spot}
+- Chattogram Club Swimming Pool
+- Foy's Lake Water Park
+- Fantasy Kingdom Water Park Dhaka
+- Nandan Park Dhaka
+
+## ৯৪. রেস্টুরেন্ট - চট্টগ্রাম বাস্তব {food}
+- Kacchi Bhai Chattogram - GEC
+- Sultan's Dine Chattogram
+- Handi Restaurant Chattogram
+- Barcode Cafe Chattogram
+- Pitstop Chattogram
+
+## ৯৫. রেস্টুরেন্ট - ঢাকা বাস্তব {food}
+- Kacchi Bhai Dhaka - Bashundhara
+- Sultan's Dine Dhaka
+- Star Kabab Dhaka
+- Nanna Biryani Dhaka
+
+## ৯৬. মিষ্টির দোকান - বাস্তব {food}
+- Fulkoli Chattogram
+- Well Food Chattogram
+- Banoful & Co. Chattogram
+- Premium Sweets Dhaka
+- Tabaq Dhaka
+
+## ৯৭. বেকারি - বাস্তব {food}
+- Cooper's Bakery Dhaka
+- Well Food Bakery Chattogram
+- King's Confectionery Chattogram
+
+## ৯৮. ফুলের দোকান - বাস্তব {shop}
+- Shahbag Flower Market Dhaka
+- Reazuddin Bazar Flower Market Chattogram
+- GEC Flower Shop Chattogram
+
+## ৯৯. কাঁচা বাজার দাম - বাস্তব
+- আজকের আলুর দাম
+- আজকের পেঁয়াজের দাম
+- আজকের মুরগির দাম
+- আজকের গরুর মাংসের দাম
+- আজকের ইলিশ মাছের দাম
+
+## ১০০. জরুরি নম্বর - বাস্তব {org}
+- জাতীয় জরুরি সেবা 999
+- ফায়ার সার্ভিস 102 - 999 থেকে
+- অ্যাম্বুলেন্স - 999
+- পুলিশ কন্ট্রোল রুম চট্টগ্রাম
+- চট্টগ্রাম মেডিকেল জরুরি বিভাগ
+
+# ── ১০১–২০০: ডকে শুধু এক লাইনের তালিকা ছিল, তাই দুই ভাগে আইটেম হিসেবে রাখা হলো ──
+## ১০১–১৫০. বাস্তব সেবা আর দোকান
+- চাকরির পরীক্ষা - PSC, NTRCA, প্রাইমারি, ব্যাংক, পুলিশ, সেনাবাহিনী
+- ভিসা অফিস - ইন্ডিয়া, দুবাই, সৌদি, মালয়েশিয়া, থাইল্যান্ড
+- ট্রাভেল এজেন্সি - চট্টগ্রামে বাস্তব এজেন্সি
+- হজ্জ / ওমরাহ এজেন্সি - বাস্তব
+- কোচিং সেন্টার - চট্টগ্রামে UCC, Focus, Retina, Medico
+- কম্পিউটার শেখার জায়গা - চট্টগ্রামে বাস্তব
+- ড্রাইভিং স্কুল - চট্টগ্রামে বাস্তব
+- গ্যাস সিলিন্ডার দোকান - চট্টগ্রামে
+- পানির ফিল্টার দোকান
+- IPS / সোলার দোকান
+- এসি সার্ভিসিং - চট্টগ্রামে
+- ফ্রিজ সার্ভিসিং
+- প্লাম্বার / ইলেকট্রিশিয়ান
+- বাসা বদলের ভ্যান / লেবার
+- ইন্টেরিয়র ডিজাইন - চট্টগ্রামে
+- ইভেন্ট ম্যানেজমেন্ট - বিয়ে, হলুদ
+- ফটোগ্রাফার - বিয়ের ফটোগ্রাফার চট্টগ্রামে
+- ভিডিও এডিটর
+- ক্যাটারিং - বিয়ের খাবার
+- ডেকোরেটর - স্টেজ, লাইটিং
+- কাজের লোক - বুয়া, ড্রাইভার, দারোয়ান
+- টিউশন মিডিয়া - চট্টগ্রামে বাস্তব
+- অনাথ আশ্রম / বৃদ্ধাশ্রম
+- এনজিও - BRAC, ASA, Grameen
+- সমিতি / ক্লাব - চট্টগ্রাম ক্লাব, চট্টগ্রাম প্রেস ক্লাব
+- রাজনৈতিক অফিস - আওয়ামী লীগ, বিএনপি, জামায়াত অফিস চট্টগ্রামে
+- সংবাদপত্র অফিস - প্রথম আলো চট্টগ্রাম অফিস, আজাদী অফিস
+- কুরিয়ার - বিদেশে মাল পাঠানো - DHL, FedEx চট্টগ্রামে
+- বিদেশে টাকা পাঠানো - Western Union, MoneyGram
+- ইসলামিক ব্যাংকিং / ইসলামিক বইয়ের দোকান
+- খেলার দোকান - ক্রিকেট ব্যাট, ফুটবল, জার্সি
+- বইয়ের দোকান - নিউ মার্কেট, চকবাজার
+- স্টেশনারি দোকান
+- গিফট শপ
+- কসমেটিকস দোকান
+- ঘড়ির দোকান
+- চশমার দোকান - চট্টগ্রামে
+- জুতার দোকান - Apex, Bata, Lotto
+- ব্যাগের দোকান
+- মোবাইল কভার দোকান
+- সাইকেল দোকান
+- হার্ডওয়্যার দোকান
+- টাইলস / স্যানিটারি দোকান
+- রং / পেইন্ট দোকান - Berger, Asian Paints
+- কাঠের দোকান / স মিল
+- লোহার দোকান
+- গ্যাসের চুলা / রাইস কুকার দোকান
+- সেলাই মেশিন দোকান
+- মাছের খামার / হ্যাচারি
+- নার্সারি - ফুলের চারা, ফলের চারা
+
+## ১৫১–২০০. ডাক্তার, মিস্ত্রি, দোকান আর পেশা
+- ডাক্তার - চট্টগ্রামে কোন ডাক্তার কই বসে, কখন বসে
+- ডাক্তার - ঢাকায়
+- হোমিওপ্যাথি ডাক্তার
+- আয়ুর্বেদিক ডাক্তার
+- দাঁতের ডাক্তার - চট্টগ্রামে বাস্তব চেম্বার
+- চোখের ডাক্তার
+- শিশু ডাক্তার
+- গাইনি ডাক্তার
+- হার্টের ডাক্তার
+- উকিল - চট্টগ্রাম কোর্টে
+- উকিল - ঢাকা কোর্টে
+- দলিল লেখক
+- ইমাম / হুজুর - মিলাদ, জানাজা
+- পুরোহিত - পূজা, বিয়ে
+- ফটোগ্রাফার - স্টুডিও - চট্টগ্রামে বাস্তব স্টুডিও
+- সাংবাদিক - চট্টগ্রামে
+- শিক্ষক - প্রাইভেট টিউটর চট্টগ্রামে
+- মেকানিক - গাড়ির মেকানিক
+- মেকানিক - বাইকের মেকানিক
+- মেকানিক - মোবাইলের মেকানিক
+- মেকানিক - ফ্রিজ / এসির মেকানিক
+- কাঠমিস্ত্রি
+- রাজমিস্ত্রি
+- রংমিস্ত্রি
+- ইলেকট্রিশিয়ান
+- প্লাম্বার
+- দারোয়ান / সিকিউরিটি গার্ড কোম্পানি
+- ড্রাইভার - মাসিক ভাড়ায়
+- বুয়া / কাজের মেয়ে
+- বাবুর্চি - বিয়ের বাবুর্চি
+- ক্যাটারিং - বাস্তব
+- মাছ বিক্রেতা - কাঁচা বাজারে
+- মাংস বিক্রেতা
+- সবজি বিক্রেতা
+- ফল বিক্রেতা
+- কাপড় বিক্রেতা - টেরিবাজার
+- স্বর্ণকার - জুয়েলারি বানায়
+- ঘড়ি মেরামত
+- জুতা মেরামত - মুচি
+- ছাতা মেরামত
+- সাইকেল মেরামত
+- টেইলার - বাস্তব দোকান
+- লন্ড্রি / ড্রাই ক্লিনার - চট্টগ্রামে
+- প্রেস / প্রিন্টিং - বিয়ের কার্ড ছাপায়
+- ফ্লেক্স / ব্যানার ছাপায়
+- কম্পিউটার প্রিন্ট / ফটোকপি দোকান
+- স্টুডিও - পাসপোর্ট সাইজ ছবি
+- কুরিয়ার - বিদেশে চিঠি পাঠায়
+- ট্রাভেল - টিকেট কাটে
+- হোটেল - রাতে থাকার হোটেল চট্টগ্রামে - বাস্তব
+
+# ── এশিয়া (২০০–২৫০) ──
+## ২০০. এশিয়া - দেশ {country}
+- বাংলাদেশ | Bangladesh
+- ভারত | India
+- পাকিস্তান | Pakistan
+- নেপাল | Nepal
+- ভুটান | Bhutan
+- শ্রীলঙ্কা | Sri Lanka
+- মালদ্বীপ | Maldives
+- আফগানিস্তান | Afghanistan
+- মিয়ানমার | Myanmar
+- থাইল্যান্ড | Thailand
+
+## ২০১. এশিয়া - দেশ আরো {country}
+- মালয়েশিয়া | Malaysia
+- সিঙ্গাপুর | Singapore
+- ইন্দোনেশিয়া | Indonesia
+- ভিয়েতনাম | Vietnam
+- ফিলিপাইন | Philippines
+- কম্বোডিয়া | Cambodia
+- লাওস | Laos
+- চীন | China
+- জাপান | Japan
+- দক্ষিণ কোরিয়া | South Korea
+
+## ২০২. এশিয়া - মধ্যপ্রাচ্য
+- সৌদি আরব - মক্কা, মদিনা
+- সংযুক্ত আরব আমিরাত - দুবাই, আবুধাবি
+- কাতার - দোহা
+- কুয়েত
+- ওমান - মাস্কাট
+- বাহরাইন
+- ইরান
+- ইরাক
+- জর্ডান
+- লেবানন
+
+## ২০৩. এশিয়া - ভিসা
+- ইন্ডিয়া ভিসা - টুরিস্ট, মেডিকেল
+- থাইল্যান্ড ভিসা
+- মালয়েশিয়া ভিসা
+- সিঙ্গাপুর ভিসা
+- দুবাই ভিসা
+- সৌদি ওমরাহ ভিসা
+- কাতার ভিসা
+- চীন ভিসা
+- জাপান ভিসা
+- দক্ষিণ কোরিয়া ভিসা
+
+## ২০৪. এশিয়া - বিমান টিকেট
+- Dhaka - Kolkata Flight
+- Dhaka - Bangkok Flight
+- Dhaka - Kuala Lumpur Flight
+- Dhaka - Singapore Flight
+- Dhaka - Dubai Flight
+- Dhaka - Jeddah Flight
+- Dhaka - Doha Flight
+- Chattogram - Dubai Flight
+- Chattogram - Sharjah Flight
+
+## ২০৫. এশিয়া - কাজের ভিসা
+- সৌদি কাজের ভিসা
+- দুবাই কাজের ভিসা
+- কাতার কাজের ভিসা
+- ওমান কাজের ভিসা
+- মালয়েশিয়া কাজের ভিসা
+- দক্ষিণ কোরিয়া EPS ভিসা
+- জাপান কাজের ভিসা
+- সিঙ্গাপুর কাজের ভিসা
+
+## ২০৬. এশিয়া - পড়াশোনা
+- ভারতে পড়াশোনা - কলকাতা, দিল্লি
+- মালয়েশিয়ায় পড়াশোনা - KL, Cyberjaya
+- চীনে পড়াশোনা - MBBS
+- জাপানে পড়াশোনা
+- দক্ষিণ কোরিয়ায় পড়াশোনা
+- থাইল্যান্ডে পড়াশোনা
+
+## ২০৭. এশিয়া - চিকিৎসা
+- ভারতে চিকিৎসা - চেন্নাই Apollo, CMC Vellore, Tata Memorial Mumbai
+- থাইল্যান্ডে চিকিৎসা - Bangkok Hospital
+- সিঙ্গাপুরে চিকিৎসা - Mount Elizabeth
+- মালয়েশিয়ায় চিকিৎসা
+
+## ২০৮. এশিয়া - পর্যটন ভারত {spot}
+- কলকাতা - New Market, Victoria Memorial, Howrah Bridge
+- দার্জিলিং
+- দিল্লি - Taj Mahal Agra
+- কাশ্মীর
+- গোয়া
+- মুম্বাই
+
+## ২০৯. এশিয়া - পর্যটন থাইল্যান্ড {spot}
+- Bangkok - Grand Palace, Chatuchak Market
+- Pattaya Beach
+- Phuket Island
+- Krabi
+
+## ২১০. এশিয়া - পর্যটন মালয়েশিয়া {spot}
+- Kuala Lumpur - Petronas Twin Towers, Batu Caves
+- Langkawi Island
+- Genting Highlands
+- Penang
+
+## ২১১. এশিয়া - পর্যটন সিঙ্গাপুর {spot}
+- Marina Bay Sands
+- Gardens by the Bay
+- Sentosa Island
+- Universal Studios Singapore
+- Mustafa Centre
+
+## ২১২. এশিয়া - পর্যটন দুবাই {spot}
+- Burj Khalifa
+- Dubai Mall
+- Palm Jumeirah
+- Global Village Dubai
+- Dubai Miracle Garden
+
+## ২১৩. এশিয়া - পর্যটন সৌদি {spot}
+- Makkah - Kaaba, Masjid al-Haram
+- Madinah - Masjid an-Nabawi
+- Jeddah Corniche
+- Riyadh - Kingdom Centre
+
+## ২১৪. এশিয়া - পর্যটন ইন্দোনেশিয়া {spot}
+- Bali Island
+- Jakarta
+- Yogyakarta - Borobudur
+
+## ২১৫. এশিয়া - পর্যটন ভিয়েতনাম {spot}
+- Hanoi
+- Ho Chi Minh City
+- Ha Long Bay
+- Da Nang
+
+## ২১৬. এশিয়া - পর্যটন নেপাল {spot}
+- Kathmandu - Pashupatinath, Thamel
+- Pokhara
+- Mount Everest Base Camp
+- Nagarkot
+
+## ২১৭. এশিয়া - পর্যটন ভুটান {spot}
+- Thimphu
+- Paro - Tiger's Nest Monastery
+
+## ২১৮. এশিয়া - পর্যটন শ্রীলঙ্কা {spot}
+- Colombo
+- Kandy - Temple of Tooth
+- Ella
+- Galle
+
+## ২১৯. এশিয়া - পর্যটন মালদ্বীপ {spot}
+- Male
+- Resort Island - Paradise Island, Sun Island
+
+## ২২০. এশিয়া - পর্যটন চীন {spot}
+- Beijing - Great Wall, Forbidden City
+- Shanghai - The Bund
+- Guangzhou
+
+## ২২১. এশিয়া - পর্যটন জাপান {spot}
+- Tokyo - Shibuya, Tokyo Tower, Disneyland
+- Osaka - Dotonbori, Universal Studios Japan
+- Kyoto - Fushimi Inari Shrine
+- Nara
+
+## ২২২. এশিয়া - পর্যটন দক্ষিণ কোরিয়া {spot}
+- Seoul - Myeongdong, Namsan Tower, Gyeongbokgung
+- Busan - Haeundae Beach
+- Jeju Island
+
+## ২২৩. এশিয়া - খাবার
+- ভারত - বিরিয়ানি, দোসা, পানি পুরি
+- থাইল্যান্ড - Tom Yum, Pad Thai
+- মালয়েশিয়া - Nasi Lemak, Roti Canai
+- জাপান - Sushi, Ramen
+- কোরিয়া - Kimchi, Bibimbap, Korean BBQ
+- চীন - Dim Sum, Noodles
+- তুরস্ক - Kebab, Baklava
+
+## ২২৪. এশিয়া - শপিং
+- Bangkok - MBK Center, Platinum Mall
+- Kuala Lumpur - Pavilion KL, Suria KLCC
+- Singapore - Orchard Road, Bugis Street
+- Dubai - Dubai Mall, Deira Gold Souk
+- Kolkata - New Market, Gariahat
+- Delhi - Sarojini Nagar, Karol Bagh
+
+## ২২৫. এশিয়া - টাকা / কারেন্সি
+- Indian Rupee - INR
+- Thai Baht - THB
+- Malaysian Ringgit - MYR
+- Singapore Dollar - SGD
+- UAE Dirham - AED
+- Saudi Riyal - SAR
+- Qatari Riyal - QAR
+- Japanese Yen - JPY
+- Korean Won - KRW
+- Chinese Yuan - CNY
+
+## ২২৬. এশিয়া - ক্রিকেট
+- India Team - Virat Kohli, Rohit Sharma
+- Pakistan Team - Babar Azam
+- Sri Lanka Team
+- Afghanistan Team
+- Asia Cup
+- IPL - Mumbai Indians, CSK, KKR, RCB
+
+## ২২৭. এশিয়া - ফুটবল
+- Saudi Pro League - Al Nassr, Al Hilal
+- J-League Japan
+- K-League Korea
+- Indian Super League - ISL
+- Bangladesh Football Team vs India
+
+## ২২৮. এশিয়া - সিনেমা
+- Bollywood - Shah Rukh Khan, Salman Khan, Alia Bhatt
+- South Indian - Allu Arjun, Vijay, Rajinikanth
+- Korean Drama - K-Drama
+- Thai Drama
+- Japanese Anime - One Piece, Naruto, Demon Slayer
+
+## ২২৯. এশিয়া - গান
+- Bollywood Song
+- K-Pop - BTS, BLACKPINK
+- Thai Song
+- Arabic Song
+- Hindi Song
+
+## ২৩০. এশিয়া - ধর্মীয় স্থান {spot}
+- Makkah - Kaaba
+- Madinah
+- Varanasi - India
+- Bodh Gaya - India
+- Lumbini - Nepal
+- Angkor Wat - Cambodia
+- Borobudur - Indonesia
+
+## ২৩১. এশিয়া - ভাষা শেখা
+- হিন্দি শেখা
+- উর্দু শেখা
+- আরবি শেখা
+- থাই ভাষা শেখা
+- মালয় ভাষা শেখা
+- জাপানি ভাষা শেখা
+- কোরিয়ান ভাষা শেখা
+- চাইনিজ ভাষা শেখা
+
+## ২৩২. এশিয়া - প্রবাসী বাংলাদেশি
+- সৌদিতে বাংলাদেশি
+- দুবাইতে বাংলাদেশি
+- কাতারে বাংলাদেশি
+- ওমানে বাংলাদেশি
+- মালয়েশিয়ায় বাংলাদেশি
+- সিঙ্গাপুরে বাংলাদেশি
+- দক্ষিণ কোরিয়ায় বাংলাদেশি
+- জাপানে বাংলাদেশি
+
+## ২৩৩. এশিয়া - প্রবাসী সেবা {org}
+- বাংলাদেশ দূতাবাস রিয়াদ
+- বাংলাদেশ দূতাবাস আবুধাবি
+- বাংলাদেশ দূতাবাস দোহা
+- বাংলাদেশ দূতাবাস কুয়ালালামপুর
+- ওয়েজ আর্নার্স কল্যাণ বোর্ড
+- প্রবাসী কল্যাণ মন্ত্রণালয়
+
+## ২৩৪. এশিয়া - ইমার্জেন্সি নম্বর
+- India Emergency 112
+- UAE Emergency 999
+- Saudi Emergency 911
+- Qatar Emergency 999
+- Singapore Emergency 999
+- Malaysia Emergency 999
+- Thailand Emergency 191
+- Japan Emergency 110 - Police, 119 - Ambulance
+
+## ২৩৫. এশিয়া - আবহাওয়া
+- দুবাই আবহাওয়া আজ
+- রিয়াদ আবহাওয়া আজ
+- ব্যাংকক আবহাওয়া আজ
+- কুয়ালালামপুর আবহাওয়া আজ
+- কলকাতা আবহাওয়া আজ
+
+## ২৩৬. এশিয়া - টাইম জোন
+- বাংলাদেশ সময় vs সৌদি সময়
+- বাংলাদেশ সময় vs দুবাই সময়
+- বাংলাদেশ সময় vs মালয়েশিয়া সময়
+- বাংলাদেশ সময় vs জাপান সময়
+- বাংলাদেশ সময় vs কোরিয়া সময়
+
+## ২৩৭. এশিয়া - ইন্টারনেট / সিম
+- দুবাই টুরিস্ট সিম - Etisalat, Du
+- থাইল্যান্ড টুরিস্ট সিম - AIS, TrueMove
+- মালয়েশিয়া টুরিস্ট সিম - CelcomDigi, Maxis
+- সিঙ্গাপুর টুরিস্ট সিম - Singtel, StarHub
+- ইন্ডিয়া টুরিস্ট সিম - Jio, Airtel
+
+## ২৩৮. এশিয়া - হোটেল
+- দুবাই হোটেল - বাজেট হোটেল
+- ব্যাংকক হোটেল - বাজেট
+- কুয়ালালামপুর হোটেল
+- কলকাতা হোটেল - বাংলাদেশিদের জন্য
+- মক্কা হোটেল - হজ্জের জন্য
+
+## ২৩৯. এশিয়া - বাস / ট্রেন
+- ভারত ট্রেন - Kolkata - Delhi Rajdhani
+- থাইল্যান্ড ট্রেন - Bangkok - Chiang Mai
+- জাপান ট্রেন - Shinkansen Bullet Train
+- কোরিয়া ট্রেন - KTX Seoul - Busan
+- মালয়েশিয়া বাস - KL - Singapore Bus
+
+## ২৪০. এশিয়া - উৎসব
+- ভারত - দিওয়ালি, হোলি, ঈদ
+- থাইল্যান্ড - Songkran Water Festival
+- চীন - Chinese New Year
+- জাপান - Cherry Blossom Sakura Festival
+- কোরিয়া - Chuseok
+- দুবাই - Dubai Shopping Festival
+- সৌদি - Riyadh Season
+
+## ২৪১. এশিয়া - বিশ্ববিদ্যালয় {org}
+- IIT India
+- University of Tokyo Japan
+- Seoul National University Korea
+- National University of Singapore
+- University of Malaya Malaysia
+- King Saud University Saudi
+
+## ২৪২. এশিয়া - বাজার / মার্কেট {spot}
+- ইন্ডিয়া - পাইকারি কাপড়ের বাজার সুরাট
+- চীন - Guangzhou Wholesale Market
+- দুবাই - Deira Gold Souk
+- ব্যাংকক - Chatuchak Weekend Market
+
+## ২৪৩. এশিয়া - ই-কমার্স {shop}
+- India - Flipkart, Amazon India
+- China - Alibaba, Taobao
+- Korea - Coupang
+- Japan - Rakuten
+- Thailand - Shopee Thailand, Lazada
+
+## ২৪৪. এশিয়া - সোশ্যাল অ্যাপ
+- India - ShareChat, Moj
+- China - WeChat, Douyin - TikTok China
+- Korea - KakaoTalk, Naver
+- Japan - LINE
+- Thailand - LINE
+
+## ২৪৫. এশিয়া - নিউজ চ্যানেল {tv}
+- India - NDTV, Aaj Tak, Zee News
+- Pakistan - Geo News, ARY News
+- Al Jazeera - Qatar
+- NHK Japan
+- KBS Korea
+- CCTV China
+
+## ২৪৬. এশিয়া - খেলার লিগ
+- IPL India
+- PSL Pakistan
+- BPL Bangladesh
+- Saudi Pro League
+- J1 League Japan
+
+## ২৪৭. এশিয়া - ঐতিহ্য {spot}
+- Taj Mahal - India
+- Great Wall - China
+- Angkor Wat - Cambodia
+- Petra - Jordan
+- Hagia Sophia - Turkey
+
+## ২৪৮. এশিয়া - সমুদ্র সৈকত {spot}
+- Phuket - Thailand
+- Bali - Indonesia
+- Boracay - Philippines
+- Cox's Bazar - Bangladesh
+- Goa Beach - India
+
+## ২৪৯. এশিয়া - পাহাড় {spot}
+- Mount Everest - Nepal
+- Mount Fuji - Japan
+- Himalaya
+- Cameron Highlands - Malaysia
+
+## ২৫০. এশিয়া - নদী
+- পদ্মা - বাংলাদেশ
+- গঙ্গা - ভারত
+- মেকং - থাইল্যান্ড, ভিয়েতনাম
+- Yangtze - চীন
+- ইরাবতী - মিয়ানমার
+
+# ── ইউরোপ (২৫১–২৭৪) ──
+## ২৫১. ইউরোপ - দেশ {country}
+- যুক্তরাজ্য | UK, United Kingdom, ইউকে
+- ফ্রান্স | France
+- জার্মানি | Germany
+- ইতালি | Italy
+- স্পেন | Spain
+- পর্তুগাল | Portugal
+- নেদারল্যান্ডস | Netherlands
+- বেলজিয়াম | Belgium
+- সুইজারল্যান্ড | Switzerland
+- অস্ট্রিয়া | Austria
+
+## ২৫২. ইউরোপ - দেশ আরো {country}
+- গ্রিস | Greece
+- তুরস্ক | Turkey, Türkiye
+- সুইডেন | Sweden
+- নরওয়ে | Norway
+- ডেনমার্ক | Denmark
+- ফিনল্যান্ড | Finland
+- পোল্যান্ড | Poland
+- হাঙ্গেরি | Hungary
+- চেক রিপাবলিক | Czech Republic
+- আয়ারল্যান্ড | Ireland
+
+## ২৫৩. ইউরোপ - ভিসা
+- UK ভিসা - Tourist, Student, Work
+- Schengen ভিসা - ফ্রান্স, জার্মানি, ইতালি, স্পেন
+- ইতালি ভিসা
+- ফ্রান্স ভিসা
+- জার্মানি ভিসা
+- পর্তুগাল ভিসা
+- গ্রিস ভিসা
+- পোল্যান্ড ভিসা
+- রোমানিয়া ভিসা
+- মাল্টা ভিসা
+
+## ২৫৪. ইউরোপ - পড়াশোনা
+- UK তে পড়াশোনা - London, Manchester
+- জার্মানিতে পড়াশোনা - ফ্রি টিউশন, DAAD
+- ইতালিতে পড়াশোনা - স্কলারশিপ
+- ফ্রান্সে পড়াশোনা
+- হাঙ্গেরিতে পড়াশোনা - Stipendium Hungaricum
+- পোল্যান্ডে পড়াশোনা
+- ফিনল্যান্ডে পড়াশোনা
+- সুইডেনে পড়াশোনা
+
+## ২৫৫. ইউরোপ - কাজের ভিসা
+- ইতালি কাজের ভিসা - Seasonal, Agriculture
+- পর্তুগাল কাজের ভিসা
+- রোমানিয়া কাজের ভিসা
+- পোল্যান্ড কাজের ভিসা
+- গ্রিস কাজের ভিসা
+- মাল্টা কাজের ভিসা
+- UK Care Worker ভিসা
+- জার্মানি Opportunity Card
+
+## ২৫৬. ইউরোপ - বিমান টিকেট
+- Dhaka - London Flight
+- Dhaka - Paris Flight
+- Dhaka - Rome Flight
+- Dhaka - Frankfurt Flight
+- Dhaka - Istanbul Flight
+- Chattogram - London Flight
+- Dhaka - Lisbon Flight
+
+## ২৫৭. ইউরোপ - পর্যটন UK {spot}
+- London - Big Ben, London Eye, Buckingham Palace, Tower Bridge
+- Manchester - Old Trafford
+- Edinburgh - Scotland
+- Oxford University
+- Cambridge University
+
+## ২৫৮. ইউরোপ - পর্যটন ফ্রান্স {spot}
+- Paris - Eiffel Tower, Louvre Museum, Arc de Triomphe
+- Disneyland Paris
+- Nice Beach
+- Marseille
+
+## ২৫৯. ইউরোপ - পর্যটন ইতালি {spot}
+- Rome - Colosseum, Vatican City, St. Peter's Basilica
+- Venice - Gondola, Grand Canal
+- Milan - Duomo
+- Florence
+- Pisa - Leaning Tower
+
+## ২৬০. ইউরোপ - পর্যটন স্পেন {spot}
+- Barcelona - Sagrada Familia, Camp Nou
+- Madrid - Real Madrid Stadium Santiago Bernabeu
+- Seville
+- Valencia Beach
+
+## ২৬১. ইউরোপ - পর্যটন জার্মানি {spot}
+- Berlin - Brandenburg Gate, Berlin Wall
+- Munich - Oktoberfest, BMW Museum
+- Frankfurt
+
+## ২৬২. ইউরোপ - পর্যটন সুইজারল্যান্ড {spot}
+- Zurich
+- Geneva - Lake Geneva
+- Interlaken - Jungfraujoch
+- Lucerne
+
+## ২৬৩. ইউরোপ - পর্যটন গ্রিস {spot}
+- Athens - Acropolis, Parthenon
+- Santorini Island
+- Mykonos Island
+
+## ২৬৪. ইউরোপ - পর্যটন তুরস্ক {spot}
+- Istanbul - Blue Mosque, Hagia Sophia, Grand Bazaar
+- Cappadocia - Hot Air Balloon
+- Antalya Beach
+- Pamukkale
+
+## ২৬৫. ইউরোপ - পর্যটন নেদারল্যান্ডস {spot}
+- Amsterdam - Canal, Van Gogh Museum, Anne Frank House
+- Rotterdam
+- Keukenhof Tulip Garden
+
+## ২৬৬. ইউরোপ - পর্যটন পর্তুগাল {spot}
+- Lisbon - Belem Tower, Tram 28
+- Porto - Douro River
+- Algarve Beach
+
+## ২৬৭. ইউরোপ - পর্যটন অস্ট্রিয়া {spot}
+- Vienna - Schonbrunn Palace, Vienna Opera
+- Salzburg - Mozart House
+- Hallstatt
+
+## ২৬৮. ইউরোপ - পর্যটন চেক {spot}
+- Prague - Old Town Square, Charles Bridge, Prague Castle
+
+## ২৬৯. ইউরোপ - পর্যটন হাঙ্গেরি {spot}
+- Budapest - Parliament, Danube River, Fisherman's Bastion, Thermal Bath
+
+## ২৭০. ইউরোপ - খাবার
+- ইতালি - Pizza, Pasta, Gelato
+- ফ্রান্স - Croissant, Baguette, French Cheese
+- স্পেন - Paella, Tapas
+- জার্মানি - Sausage, Pretzel
+- তুরস্ক - Kebab, Baklava, Turkish Tea
+- UK - Fish and Chips
+- গ্রিস - Greek Salad, Gyros
+
+## ২৭১. ইউরোপ - শপিং
+- London - Oxford Street, Harrods, Primark
+- Paris - Champs-Elysees, Galeries Lafayette
+- Milan - Galleria Vittorio Emanuele
+- Istanbul - Grand Bazaar, Spice Bazaar
+- Barcelona - La Rambla
+
+## ২৭২. ইউরোপ - টাকা / কারেন্সি
+- Euro - EUR - ফ্রান্স, জার্মানি, ইতালি, স্পেন
+- British Pound - GBP - UK
+- Swiss Franc - CHF
+- Turkish Lira - TRY
+- Swedish Krona - SEK
+- Norwegian Krone - NOK
+- Danish Krone - DKK
+- Polish Zloty - PLN
+
+## ২৭৩. ইউরোপ - ফুটবল লিগ
+- English Premier League - Man City, Arsenal, Liverpool, Man United, Chelsea
+- La Liga Spain - Real Madrid, Barcelona, Atletico Madrid
+- Serie A Italy - Inter, AC Milan, Juventus, Napoli
+- Bundesliga Germany - Bayern Munich, Dortmund
+- Ligue 1 France - PSG, Marseille
+- UEFA Champions League
+
+## ২৭৪. ইউরোপ - ফুটবল খেলোয়াড়
+- Erling Haaland - Man City
+- Kylian Mbappe - Real Madrid
+- Lamine Yamal - Barcelona
+- Harry Kane - Bayern Munich
+- Mohamed Salah - Liverpool
+- Cristiano Ronaldo - Al Nassr - আগে Man United, Real Madrid
+
+## ৩৫১. চলমান রাজনীতি - বাংলাদেশ {news}
+- বাংলাদেশ নির্বাচন আপডেট
+- বাংলাদেশ সংসদ আপডেট
+- অন্তর্বর্তীকালীন সরকার আপডেট
+- চট্টগ্রাম রাজনীতি আপডেট
+- BNP আপডেট
+- আওয়ামী লীগ আপডেট
+- জামায়াত আপডেট
+- NCP আপডেট
+- সোর্স: Prothom Alo, Daily Star, BBC Bangla, Jamuna TV, Somoy TV
+
+## ৩৫২. চলমান রাজনীতি - ভারত {news}
+- ভারত নির্বাচন আপডেট
+- মোদী আপডেট
+- রাহুল গান্ধী আপডেট
+- ভারত-বাংলাদেশ সম্পর্ক
+- সোর্স: NDTV, Aaj Tak, BBC Hindi, Times of India
+
+## ৩৫৩. চলমান রাজনীতি - USA {news}
+- USA প্রেসিডেন্ট আপডেট
+- USA নির্বাচন আপডেট
+- ট্রাম্প আপডেট
+- USA - চীন সম্পর্ক
+- সোর্স: CNN, BBC, New York Times, Fox News
+
+## ৩৫৪. চলমান রাজনীতি - UK / ইউরোপ {news}
+- UK প্রধানমন্ত্রী আপডেট
+- ফ্রান্স প্রেসিডেন্ট আপডেট
+- জার্মানি চ্যান্সেলর আপডেট
+- EU আপডেট
+- সোর্স: BBC UK, Euronews, DW, France 24
+
+## ৩৫৫. চলমান রাজনীতি - মধ্যপ্রাচ্য {news}
+- সৌদি আরব আপডেট
+- UAE আপডেট
+- কাতার আপডেট
+- ইরান আপডেট
+- সোর্স: Al Jazeera, Arab News, TRT World
+
+## ৩৫৬. যুদ্ধ - ইউক্রেন-রাশিয়া {news}
+- ইউক্রেন যুদ্ধ আজকের আপডেট
+- রাশিয়া আপডেট - পুতিন
+- ইউক্রেন - জেলেনস্কি আপডেট
+- NATO আপডেট
+- সোর্স: BBC, Reuters, Al Jazeera, CNN
+
+## ৩৫৭. যুদ্ধ - ফিলিস্তিন-ইসরায়েল {news}
+- গাজা আজকের আপডেট
+- ফিলিস্তিন আপডেট
+- ইসরায়েল আপডেট
+- লেবানন আপডেট
+- সোর্স: Al Jazeera, BBC, Reuters
+
+## ৩৫৮. যুদ্ধ - মিয়ানমার {news}
+- মিয়ানমার যুদ্ধ আপডেট
+- রাখাইন আপডেট
+- রোহিঙ্গা আপডেট
+- সোর্স: BBC Burmese, DVB, Irrawaddy
+
+## ৩৫৯. যুদ্ধ - সুদান / আফ্রিকা {news}
+- সুদান যুদ্ধ আপডেট
+- কঙ্গো যুদ্ধ আপডেট
+- ইথিওপিয়া আপডেট
+- সোর্স: BBC Africa, Al Jazeera, Reuters
+
+## ৩৬০. যুদ্ধ - এশিয়া টেনশন {news}
+- চীন - তাইওয়ান টেনশন
+- ভারত - পাকিস্তান টেনশন
+- ভারত - চীন সীমান্ত
+- উত্তর কোরিয়া - দক্ষিণ কোরিয়া টেনশন
+- সোর্স: BBC, Reuters, NHK
+
+## ৩৬১. অর্থনীতি - বাংলাদেশ {news}
+- বাংলাদেশ বাজেট আপডেট
+- বাংলাদেশ GDP আপডেট
+- বাংলাদেশ মূল্যস্ফীতি - জিনিসের দাম
+- বাংলাদেশ রিজার্ভ আপডেট
+- সোর্স: Bangladesh Bank, Prothom Alo Business, Daily Star Business
+
+## ৩৬২. অর্থনীতি - টাকার দাম {news}
+- ডলার রেট আজ - বাংলাদেশ
+- সৌদি রিয়াল রেট আজ
+- দুবাই দিরহাম রেট আজ
+- ইউরো রেট আজ
+- পাউন্ড রেট আজ
+- সোর্স: Bangladesh Bank, XE Currency, Google Finance
+
+## ৩৬৩. অর্থনীতি - সোনা / রুপা {news}
+- সোনার দাম আজ বাংলাদেশ - 22 ক্যারেট, 21 ক্যারেট, 18 ক্যারেট
+- রুপার দাম আজ
+- সোর্স: BAJUS, Prothom Alo
+
+## ৩৬৪. অর্থনীতি - তেল / গ্যাস {news}
+- পেট্রোল দাম আজ বাংলাদেশ
+- ডিজেল দাম আজ
+- অকটেন দাম আজ
+- গ্যাস সিলিন্ডার দাম আজ
+- বিশ্ববাজারে তেলের দাম - Brent Crude
+- সোর্স: BPC, Reuters Energy
+
+## ৩৬৫. অর্থনীতি - শেয়ার বাজার {news}
+- DSE - Dhaka Stock Exchange আজ
+- CSE - Chattogram Stock Exchange আজ
+- শেয়ার বাজার টপ গেইনার
+- সোর্স: DSE Official, CSE Official
+
+## ৩৬৬. অর্থনীতি - বিশ্ব অর্থনীতি {news}
+- USA অর্থনীতি - Fed Rate, Inflation
+- চীন অর্থনীতি
+- ভারত অর্থনীতি - Sensex, Nifty
+- EU অর্থনীতি - ECB Rate
+- সোর্স: Reuters, Bloomberg, CNBC
+
+## ৩৬৭. অর্থনীতি - ক্রিপ্টো {news}
+- Bitcoin দাম আজ
+- Ethereum দাম আজ
+- USDT দাম আজ
+- Binance আপডেট
+- সোর্স: CoinMarketCap, Binance, CoinGecko
+
+## ৩৬৮. অর্থনীতি - চাকরি বাজার {news}
+- বাংলাদেশে চাকরির খবর আজ
+- সরকারি চাকরির খবর
+- বিদেশে চাকরির খবর - সৌদি, দুবাই, মালয়েশিয়া
+- সোর্স: Bdjobs, Chakri.com, Prothom Alo Jobs
+
+## ৩৬৯. শিক্ষা - বাংলাদেশ {news}
+- SSC রেজাল্ট আপডেট
+- HSC রেজাল্ট আপডেট
+- SSC পরীক্ষার রুটিন
+- HSC পরীক্ষার রুটিন
+- বিশ্ববিদ্যালয় ভর্তি আপডেট - ঢাবি, চবি, বুয়েট
+- সোর্স: Dhaka Education Board, Chattogram Board, educationboard.gov.bd
+
+## ৩৭০. শিক্ষা - ভর্তি / স্কলারশিপ {news}
+- মেডিকেল ভর্তি আপডেট
+- বুয়েট ভর্তি আপডেট
+- ক্যাডেট কলেজ ভর্তি
+- স্কলারশিপ - জাপান, কোরিয়া, হাঙ্গেরি, চীন
+- সোর্স: DGHS, BUET, MEXT Japan
+
+## ৩৭১. শিক্ষা - বিশ্ব {news}
+- IELTS রেজাল্ট / তারিখ
+- TOEFL আপডেট
+- SAT আপডেট
+- GRE আপডেট
+- সোর্স: British Council, IDP, ETS
+
+## ৩৭২. শিক্ষা - অনলাইন কোর্স {news}
+- 10 Minute School কোর্স | https://10minuteschool.com
+- Coursera ফ্রি কোর্স | https://www.coursera.org
+- Khan Academy বাংলা
+- Programming Hero
+- সোর্স: 10minuteschool.com, coursera.org
+
+## ৩৭৩. পরিস্থিতি - চট্টগ্রাম {news}
+- চট্টগ্রামে আজ কি হচ্ছে
+- চট্টগ্রামে জ্যাম আপডেট - GEC, Agrabad, New Market
+- চট্টগ্রামে বৃষ্টি আপডেট
+- চট্টগ্রামে লোডশেডিং আপডেট
+- সোর্স: Chattogram News, Cplus, Azadi
+
+## ৩৭৪. পরিস্থিতি - ঢাকা {news}
+- ঢাকায় জ্যাম আপডেট
+- ঢাকায় বৃষ্টি
+- ঢাকায় বায়ু দূষণ - AQI আজ
+- ঢাকা মেট্রো রেল আপডেট
+- সোর্স: Dhaka Tribune, Prothom Alo Dhaka
+
+## ৩৭৫. পরিস্থিতি - কক্সবাজার / সিলেট {news}
+- কক্সবাজারে সমুদ্রের ঢেউ / সতর্কতা
+- সেন্টমার্টিন জাহাজ আপডেট
+- সিলেটে বন্যা আপডেট
+- সোর্স: Cox's Bazar News, Sylhet News
+
+## ৩৭৬. পরিস্থিতি - সারাদেশ {news}
+- বাংলাদেশে বন্যা আপডেট
+- বাংলাদেশে ভূমিকম্প আপডেট
+- বাংলাদেশে ঘূর্ণিঝড় আপডেট
+- সোর্স: BMD, FFWC
+
+## ৩৭৭. জলবায়ু - বাংলাদেশ {news}
+- আজকের আবহাওয়া চট্টগ্রাম
+- আজকের আবহাওয়া ঢাকা
+- আগামী 7 দিনের আবহাওয়া
+- বৃষ্টির পূর্বাভাস
+- শীতের আপডেট
+- সোর্স: BMD, AccuWeather, Windy.com
+
+## ৩৭৮. জলবায়ু - বিশ্ব {news}
+- বিশ্ব উষ্ণায়ন আপডেট
+- COP Summit আপডেট
+- সমুদ্রের পানি বাড়া - বাংলাদেশ
+- বায়ু দূষণ - বিশ্বের সবচেয়ে দূষিত শহর
+- সোর্স: UN Climate, IPCC, WHO Air Quality
+
+## ৩৭৯. জলবায়ু - প্রাকৃতিক দুর্যোগ {news}
+- ভূমিকম্প আজ কোথায়
+- ঘূর্ণিঝড় ট্র্যাকিং - Bay of Bengal
+- সুনামি সতর্কতা
+- দাবানল - California, Australia
+- সোর্স: USGS Earthquake, IMD India, JTWC
+
+## ৩৮০. বিশ্বকোষ - দেশ
+- বাংলাদেশ সম্পর্কে সব তথ্য
+- ভারত সম্পর্কে সব তথ্য
+- USA সম্পর্কে সব তথ্য
+- চীন সম্পর্কে সব তথ্য
+- সোর্স: Wikipedia, Britannica, World Bank Data
+
+## ৩৮১. বিশ্বকোষ - ইতিহাস
+- বাংলাদেশের মুক্তিযুদ্ধ 1971
+- ভাষা আন্দোলন 1952
+- দ্বিতীয় বিশ্বযুদ্ধ
+- প্রথম বিশ্বযুদ্ধ
+- মুঘল সাম্রাজ্য
+- সোর্স: Wikipedia, Banglapedia
+
+## ৩৮২. বিশ্বকোষ - বিজ্ঞান
+- মহাকাশ - NASA আপডেট, ISRO, SpaceX
+- চাঁদে অভিযান আপডেট
+- মঙ্গল গ্রহ অভিযান
+- ব্ল্যাক হোল
+- AI আবিষ্কার
+- সোর্স: NASA, SpaceX, Nature, Science Daily
+
+## ৩৮৩. বিশ্বকোষ - ভূগোল
+- বিশ্বের সবচেয়ে বড় দেশ
+- বিশ্বের সবচেয়ে লম্বা পাহাড় - Everest
+- বিশ্বের সবচেয়ে লম্বা নদী - Nile, Amazon
+- বিশ্বের সবচেয়ে বড় মরুভূমি - Sahara
+- সোর্স: Wikipedia, National Geographic
+
+## ৩৮৪. বিশ্বকোষ - মানুষ
+- বিশ্বের সবচেয়ে ধনী ব্যক্তি - Elon Musk, Jeff Bezos
+- বিশ্বের সবচেয়ে লম্বা মানুষ
+- বিশ্বের সবচেয়ে বয়স্ক মানুষ
+- নোবেল পুরস্কার 2026
+- সোর্স: Forbes, Nobel Prize Official
+
+## ৩৮৫. বিশ্বকোষ - ধর্ম
+- ইসলাম - কোরআন, হাদিস, মক্কা
+- হিন্দু ধর্ম - বেদ, গীতা
+- বৌদ্ধ ধর্ম - বুদ্ধ
+- খ্রিস্টান ধর্ম - বাইবেল
+- সোর্স: Wikipedia, Britannica
+
+## ৩৮৬. বিশ্বকোষ - খেলা
+- ক্রিকেট ইতিহাস - বিশ্বকাপ 2026
+- ফুটবল বিশ্বকাপ 2026 - USA, Canada, Mexico
+- অলিম্পিক 2026
+- সোর্স: ICC, FIFA, Olympics Official
+
+## ৩৮৭. বিশ্বকোষ - প্রাণী / প্রকৃতি
+- সুন্দরবন - Royal Bengal Tiger
+- প্রাণী - হাতি, বাঘ, সিংহ
+- ডাইনোসর
+- তিমি মাছ
+- সোর্স: National Geographic, WWF
+
+## ৩৮৮. বিশ্বকোষ - প্রযুক্তি
+- AI ইতিহাস - ChatGPT, Gemini
+- ইন্টারনেট ইতিহাস
+- মোবাইল ইতিহাস - iPhone, Samsung
+- কম্পিউটার ইতিহাস
+- সোর্স: Wikipedia, TechCrunch, The Verge
+
+## ৩৮৯. বিশ্বকোষ - স্বাস্থ্য
+- ডায়াবেটিস - লক্ষণ, প্রতিকার
+- হার্টের রোগ
+- ক্যান্সার আপডেট
+- ডেঙ্গু আপডেট বাংলাদেশ
+- করোনা আপডেট
+- সোর্স: WHO, DGHS Bangladesh, CDC
+
+## ৩৯০. বিশ্বকোষ - আইন
+- বাংলাদেশ সংবিধান
+- বাংলাদেশ পাসপোর্ট আইন
+- বাংলাদেশ ট্রাফিক আইন
+- আন্তর্জাতিক আইন - UN
+- সোর্স: Bangladesh Law, UN Official
+
+## ৩৯১. লাইভ - খেলা {news}
+- লাইভ ক্রিকেট স্কোর - বাংলাদেশ
+- লাইভ ফুটবল স্কোর
+- BPL লাইভ স্কোর
+- IPL লাইভ স্কোর
+- সোর্স: ESPNcricinfo, Cricbuzz, Sofascore
+
+## ৩৯২. লাইভ - টিভি {tv}
+- Jamuna TV Live
+- Somoy TV Live
+- Channel 24 Live
+- BBC Bangla Live
+- Al Jazeera Live
+
+## ৩৯৩. লাইভ - আবহাওয়া রাডার {news}
+- বাংলাদেশ রাডার লাইভ
+- ঘূর্ণিঝড় লাইভ ট্র্যাকিং
+- সোর্স: Windy.com, BMD, Zoom Earth
+
+## ৩৯৪. লাইভ - ট্রাফিক {news}
+- ঢাকা ট্রাফিক লাইভ ম্যাপ
+- চট্টগ্রাম ট্রাফিক লাইভ ম্যাপ
+- সোর্স: Google Maps, Pathao Map
+
+## ৩৯৫. লাইভ - ফ্লাইট {news}
+- Dhaka Airport ফ্লাইট স্ট্যাটাস - Shahjalal
+- Chattogram Airport ফ্লাইট স্ট্যাটাস
+- ফ্লাইট ট্র্যাকিং লাইভ
+- সোর্স: Flightradar24, FlightAware
+
+## ৩৯৬. লাইভ - ট্রেন {news}
+- বাংলাদেশ ট্রেন লাইভ লোকেশন
+- ট্রেনের টিকেট - Shohoz, Railway e-Ticket
+- সোর্স: Bangladesh Railway, Shohoz.com
+
+## ৩৯৭. সরকারি সেবা লিংক - বাংলাদেশ {org}
+- পাসপোর্ট | https://passport.gov.bd
+- NID | https://nidw.gov.bd
+- জন্ম নিবন্ধন | https://bdris.gov.bd
+- ভূমি | https://land.gov.bd
+- ই-পর্চা | https://eporcha.gov.bd
+- পুলিশ ক্লিয়ারেন্স | https://pcc.police.gov.bd
+- BRTA | https://brta.gov.bd
+
+## ৩৯৮. সরকারি সেবা লিংক - চাকরি {org}
+- PSC | https://bpsc.gov.bd
+- NTRCA | https://ntrca.gov.bd
+- প্রাইমারি | https://dpe.gov.bd
+- বাংলাদেশ ব্যাংক | https://bb.org.bd
+
+## ৩৯৯. সরকারি সেবা লিংক - শিক্ষা {org}
+- Education Board | https://educationboardresults.gov.bd
+- NU | https://nu.ac.bd
+- Dhaka University | https://du.ac.bd
+- Chattogram University | https://cu.ac.bd
+
+## ৪০০. সরকারি সেবা লিংক - স্বাস্থ্য {org}
+- DGHS | https://dghs.gov.bd
+- স্বাস্থ্য বাতায়ন 16263
+- হাসপাতাল তালিকা | https://dghs.gov.bd
+
+## ৪০১. বিশ্ব সংস্থা
+- জাতিসংঘ - UN | un.org
+- WHO - বিশ্ব স্বাস্থ্য সংস্থা | who.int
+- UNICEF
+- UNESCO
+- World Bank
+- IMF
+
+## ৪০২. বাংলাদেশ সংস্থা
+- BRAC
+- Grameen Bank
+- ASA
+- Prothom Alo
+- Bangladesh Red Crescent
+
+## ৪০৩. ধর্মীয় লিংক
+- নামাজের সময় - Islamic Foundation
+- রোজার সময়সূচি - Islamic Foundation
+- হজ্জ | https://hajj.gov.bd
+- কোরআন | https://quran.com
+
+## ৪০৪. খেলার অফিসিয়াল
+- ICC | https://icc-cricket.com
+- FIFA | https://fifa.com
+- BPL | https://bplt20.com
+- BCB | https://tigercricket.com.bd
+
+## ৪০৫. মুভি / গান লিংক
+- IMDb | https://imdb.com
+- YouTube | https://youtube.com
+- Spotify | https://spotify.com
+- Netflix | https://netflix.com
+- Hoichoi | https://hoichoi.tv
+
+## ৪০৬. বই / লাইব্রেরি লিংক
+- Google Books
+- Bangla Boi - বই পড়া
+- National Library | https://nlb.gov.bd
+- Project Gutenberg
+
+## ৪০৭. মানচিত্র লিংক
+- Google Maps
+- OpenStreetMap
+- Bangladesh Map - LGED
+
+## ৪০৮. অনুবাদ লিংক
+- Google Translate
+- DeepL Translate
+
+## ৪০৯. AI টুল লিংক
+- ChatGPT | https://chat.openai.com
+- Gemini | https://gemini.google.com
+- Meta AI
+- Claude
+- Perplexity
+
+## ৪১০. সোশ্যাল লিংক
+- Facebook
+- Instagram
+- YouTube
+- TikTok
+- WhatsApp
+- Telegram
+
+## ৪১১. চট্টগ্রাম নিউজ লিংক {tv}
+- Dainik Azadi Chattogram
+- Suprobhat Bangladesh
+- Cplus TV Chattogram
+- Chattogram Pratidin
+
+## ৪১২. ঢাকা নিউজ লিংক
+- Prothom Alo
+- Daily Star
+- Kaler Kantho
+- Jugantor
+- Ittefaq
+
+## ৪১৩. আন্তর্জাতিক নিউজ লিংক
+- BBC News
+- BBC Bangla
+- Al Jazeera English
+- Reuters
+- CNN
+- DW News
+
+## ৪১৪. ভারত নিউজ লিংক {tv}
+- NDTV
+- Times of India
+- Aaj Tak
+- Zee News
+
+## ৪১৫. মধ্যপ্রাচ্য নিউজ লিংক {tv}
+- Al Jazeera Arabic
+- Arab News
+- Gulf News Dubai
+- Saudi Gazette
+
+## ৪১৬. USA নিউজ লিংক {tv}
+- CNN
+- New York Times
+- Washington Post
+- Fox News
+
+## ৪১৭. ইউরোপ নিউজ লিংক {tv}
+- BBC UK
+- Euronews
+- France 24
+- DW Germany
+
+## ৪১৮. অর্থনীতি নিউজ লিংক {tv}
+- Bloomberg
+- Reuters Business
+- CNBC
+- Financial Times
+- Economic Times India
+
+## ৪১৯. ক্রিপ্টো নিউজ লিংক {tv}
+- CoinDesk
+- Cointelegraph
+- Binance News
+
+## ৪২০. খেলা নিউজ লিংক {tv}
+- ESPN
+- Cricbuzz
+- ESPNcricinfo
+- Goal.com | https://goal.com
+
+## ৪২১. প্রযুক্তি নিউজ লিংক {tv}
+- TechCrunch
+- The Verge
+- Wired
+- GSMArena - মোবাইল দাম
+
+## ৪২২. বিজ্ঞান নিউজ লিংক {tv}
+- NASA News
+- Nature
+- Science Daily
+- Space.com | https://space.com
+
+## ৪২৩. আবহাওয়া লিংক
+- BMD | https://bmd.gov.bd
+- AccuWeather
+- Windy
+- Zoom Earth
+
+## ৪২৪. ভূমিকম্প লিংক
+- USGS Earthquake
+- EMSC
+
+## ৪২৫. ফ্লাইট লিংক
+- Flightradar24
+- Biman | https://biman-airlines.com
+- US-Bangla | https://usbair.com
+- Novoair
+
+## ৪২৬. ট্রেন লিংক
+- Bangladesh Railway | https://railway.gov.bd
+- Shohoz | https://shohoz.com
+- Indian Railway - IRCTC
+
+## ৪২৭. বাস লিংক
+- Shohoz Bus
+- Green Line | https://greenlineparibahan.com
+- Shyamoli | https://shyamoli.com
+- Saudia - Chattogram
+
+## ৪২৮. হোটেল লিংক
+- Booking.com | https://booking.com
+- Agoda
+- Airbnb
+- OYO Rooms
+
+## ৪২৯. খাবার লিংক
+- Foodpanda
+- Pathao Food
+- Zomato India
+
+## ৪৩০. চাকরি লিংক
+- Bdjobs
+- LinkedIn Jobs
+- Indeed
+- Chakri.com | https://chakri.com
+
+## ৪৩১. ভিসা লিংক
+- VFS Global | https://vfsglobal.com
+- US Visa | https://ustraveldocs.com
+- UK Visa | https://gov.uk
+- Schengen Visa
+
+## ৪৩২. দূতাবাস লিংক {org}
+- US Embassy Dhaka
+- UK High Commission Dhaka
+- Bangladesh Embassy London
+
+## ৪৩৩. ব্যাংক লিংক
+- Bangladesh Bank
+- bKash | https://bkash.com
+- Nagad | https://nagad.com.bd
+- Dutch Bangla Bank
+
+## ৪৩৪. ই-কমার্স লিংক {shop}
+- Daraz | https://daraz.com.bd
+- Amazon
+- Alibaba
+- Flipkart India
+
+## ৪৩৫. শিক্ষা লিংক
+- 10 Minute School
+- Coursera
+- Khan Academy
+- British Council
+
+## ৪৩৬. স্বাস্থ্য লিংক
+- WHO
+- DGHS
+- Mayo Clinic
+- WebMD
+
+## ৪৩৭. আইন লিংক {org}
+- Bangladesh Supreme Court
+- Bangladesh Police | https://police.gov.bd
+- 999 Emergency
+
+## ৪৩৮. জলবায়ু লিংক
+- UN Climate Change | https://unfccc.int
+- IPCC
+- Greenpeace
+
+## ৪৩৯. ইতিহাস লিংক
+- Wikipedia
+- Banglapedia | https://bn.banglapedia.org
+- Britannica
+
+## ৪৪০. বিশ্বকোষ লিংক
+- বাংলা উইকিপিডিয়া | https://bn.wikipedia.org
+- English Wikipedia | https://en.wikipedia.org
+- Britannica | https://britannica.com
+- World Factbook - CIA
+
+## ৪৪১. ধর্ম লিংক
+- Quran.com | https://quran.com
+- Hadith | https://sunnah.com
+- Bible | https://bible.com
+- Bhagavad Gita
+
+## ৪৪২. গান লিংক
+- Spotify
+- YouTube Music
+- JioSaavn India
+
+## ৪৪৩. সিনেমা লিংক
+- IMDb
+- Rotten Tomatoes
+- Chorki
+- Hoichoi
+
+## ৪৪৪. গেম লিংক
+- Steam
+- Epic Games
+- PlayStation Store
+
+## ৪৪৫. ক্রিকেট লিংক
+- ICC
+- Cricbuzz
+- ESPNcricinfo
+- BCB
+
+## ৪৪৬. ফুটবল লিংক
+- FIFA
+- UEFA
+- Premier League
+- La Liga
+
+## ৪৪৭. টেনিস / অলিম্পিক লিংক
+- ATP Tennis
+- Olympics | https://olympics.com
+- Wimbledon
+
+## ৪৪৮. মহাকাশ লিংক
+- NASA | https://nasa.gov
+- ISRO | https://isro.gov.in
+- SpaceX | https://spacex.com
+- ESA | https://esa.int
+
+## ৪৪৯. পরিবেশ লিংক
+- WWF
+- Greenpeace
+- UN Environment
+
+## ৪৫০. মানবাধিকার লিংক
+- UN Human Rights
+- Amnesty International
+- Human Rights Watch
+
+## ৪৫১. শিশু / নারী লিংক
+- UNICEF
+- UN Women
+- Save the Children
+
+## ৪৫২. খাদ্য লিংক
+- FAO - UN Food
+- World Food Programme
+
+## ৪৫৩. পানি লিংক
+- UNICEF Water
+- Water.org | https://water.org
+
+## ৪৫৪. বিদ্যুৎ লিংক {org}
+- BPDB Chattogram
+- DESCO Dhaka
+- DPDC Dhaka
+
+## ৪৫৫. গ্যাস লিংক {org}
+- KGDCL Chattogram
+- Titas Gas Dhaka
+- Petrobangla
+
+## ৪৫৬. রাস্তা লিংক {org}
+- RHD - Roads and Highways Bangladesh
+- Dhaka Transport - DTCA
+- Chattogram Development Authority - CDA
+
+## ৪৫৭. বন্দর লিংক {org}
+- Chattogram Port | https://cpa.gov.bd
+- Mongla Port
+- Dhaka Airport - HSIA
+
+## ৪৫৮. কাস্টমস লিংক {org}
+- Bangladesh Customs | https://nbr.gov.bd
+- NBR - National Board of Revenue
+
+## ৪৫৯. নির্বাচন লিংক {org}
+- Election Commission | https://ecs.gov.bd
+- Election Results | https://ecs.gov.bd
+
+## ৪৬০. আদালত লিংক {org}
+- Supreme Court | https://supremecourt.gov.bd
+- Chattogram Court
+- Dhaka Court
+
+## ৪৬১. পুলিশ লিংক {org}
+- Bangladesh Police
+- Chattogram Metropolitan Police - CMP
+- Dhaka Metropolitan Police - DMP
+- RAB
+
+## ৪৬২. সেনাবাহিনী লিংক {org}
+- Bangladesh Army | https://army.mil.bd
+- Bangladesh Navy | https://navy.mil.bd
+- Bangladesh Air Force | https://baf.mil.bd
+
+## ৪৬৩. ফায়ার সার্ভিস লিংক {org}
+- Fire Service | https://fireservice.gov.bd
+- 999
+
+## ৪৬৪. রেড ক্রিসেন্ট লিংক {org}
+- Bangladesh Red Crescent | https://bdrcs.org
+- Red Cross
+
+## ৪৬৫. এনজিও লিংক
+- BRAC | https://brac.net
+- ASA
+- Grameen Bank
+
+## ৪৬৬. ইসলামিক লিংক
+- Islamic Foundation Bangladesh
+- Hajj | https://hajj.gov.bd
+- Al-Azhar Egypt
+
+## ৪৬৭. হিন্দু / বৌদ্ধ লিংক
+- Dhakeshwari Temple
+- Buddhist Temple - Dhaka
+
+## ৪৬৮. খ্রিস্টান লিংক
+- Catholic Church Bangladesh
+- Vatican | https://vatican.va
+
+## ৪৬৯. পর্যটন লিংক
+- Bangladesh Tourism | https://tourism.gov.bd
+- Cox's Bazar Tourism
+- Sundarbans Tourism
+
+## ৪৭০. হোটেল লিংক - বাংলাদেশ
+- Sayeman Beach Resort Cox's Bazar
+- Hotel Cox Today
+- The Peninsula Chattogram
+- Radisson Blu Chattogram
+
+## ৪৭১. রেস্টুরেন্ট লিংক - চট্টগ্রাম {food}
+- Kacchi Bhai Chattogram
+- Handi Chattogram
+- Barcode Chattogram
+
+## ৪৭২. স্কুল লিংক - চট্টগ্রাম {org}
+- Chattogram Collegiate School
+- Chattogram College
+- CUET
+
+## ৪৭৩. কলেজ লিংক - ঢাকা {org}
+- Dhaka College
+- Notre Dame College
+- Viqarunnisa Noon
+
+## ৪৭৪. বিশ্ববিদ্যালয় লিংক {org}
+- DU, CU, BUET, SUST, RU
+- Oxford, Cambridge, Harvard
+
+## ৪৭৫. মেডিকেল লিংক {org}
+- Dhaka Medical College
+- Chattogram Medical College
+- Square Hospital
+- Evercare Hospital
+
+## ৪৭৬. ফার্মেসি লিংক
+- Lazz Pharma
+- Ibn Sina Pharmacy
+- Model Pharmacy
+
+## ৪৭৭. ডায়াগনস্টিক লিংক
+- Popular Diagnostic
+- Chevron Chattogram
+- LabAid Dhaka
+
+## ৪৭৮. কুরিয়ার লিংক
+- Sundarban Courier
+- SA Paribahan
+- Pathao Courier
+- DHL Bangladesh
+- FedEx Bangladesh
+
+## ৪৭৯. মোবাইল লিংক
+- Grameenphone | https://grameenphone.com
+- Robi | https://robi.com.bd
+- Banglalink | https://banglalink.net
+- Airtel
+
+## ৪৮০. ইন্টারনেট লিংক
+- Link3 Chattogram
+- Amber IT
+- Carnival Internet
+- Dot Internet Chattogram
+
+## ৪৮১. ব্যাংক অ্যাপ লিংক
+- bKash App
+- Nagad App
+- Rocket App
+- City Touch App
+
+## ৪৮২. রাইড লিংক
+- Pathao App
+- Uber App
+- inDrive App
+
+## ৪৮৩. ডেলিভারি লিংক
+- Foodpanda App
+- Pathao Food App
+- Daraz App
+
+## ৪৮৪. শপিং লিংক {shop}
+- Aarong | https://aarong.com
+- Yellow
+- Sailor
+- Infinity
+
+## ৪৮৫. বই লিংক {shop}
+- Rokomari.com | https://rokomari.com
+- Boicity.com | https://boicity.com
+- Pathok Point
+
+## ৪৮৬. জব লিংক
+- Bdjobs.com | https://bdjobs.com
+- LinkedIn
+- BDjobs - Govt Job
+
+## ৪৮৭. ফ্রিল্যান্সিং লিংক
+- Fiverr
+- Upwork
+- Freelancer.com | https://freelancer.com
+
+## ৪৮৮. ভিডিও লিংক
+- YouTube
+- TikTok
+- Facebook Watch
+- Instagram Reels
+
+## ৪৮৯. মিউজিক লিংক
+- Spotify
+- YouTube Music
+- Gaana India
+
+## ৪৯০. পডকাস্ট লিংক
+- Spotify Podcast
+- Apple Podcast
+- Bangla Podcast
+
+## ৪৯১. গেম লিংক - মোবাইল
+- Free Fire
+- PUBG Mobile
+- eFootball
+- Roblox
+
+## ৪৯২. স্পোর্টস লিংক
+- BPL Official
+- IPL Official
+- Premier League Official
+
+## ৪৯৩. লাইভ স্কোর লিংক
+- Cricbuzz Live
+- Sofascore Live
+- Flashscore
+
+## ৪৯৪. আবহাওয়া অ্যাপ লিংক
+- AccuWeather App
+- Windy App
+- BMD App
+
+## ৪৯৫. মানচিত্র অ্যাপ লিংক
+- Google Maps App
+- Maps.me | https://maps.me
+
+## ৪৯৬. অনুবাদ অ্যাপ লিংক
+- Google Translate App
+- Papago - Korea
+
+## ৪৯৭. AI অ্যাপ লিংক
+- ChatGPT App
+- Gemini App
+- Meta AI App
+- Perplexity App
+
+## ৪৯৮. ব্যাংকিং অ্যাপ লিংক
+- bKash, Nagad, Rocket
+- Dutch Bangla NexusPay
+- BRAC Astha App
+
+## ৪৯৯. সরকারি অ্যাপ লিংক
+- MyGov Bangladesh
+- e-Passport App
+- BRTA Service App
+- 999 App
+
+## ৫০০. জরুরি লিংক - সব একসাথে
+- 999 - জাতীয় জরুরি
+- 16263 - স্বাস্থ্য বাতায়ন
+- 109 - নারী ও শিশু নির্যাতন
+- 333 - সরকারি তথ্য
+- 106 - দুদক
+- 999 - ফায়ার, পুলিশ, অ্যাম্বুলেন্স
+
+## ৫০১. ওপেন ডেটা সোর্স
+- Wikipedia / Wikidata - লেখা + তথ্য | https://www.wikidata.org
+- OpenStreetMap - দোকান, রাস্তা, লোকেশন | https://www.openstreetmap.org
+- সরকারি ওপেন ডাটা | https://data.gov.bd
+- Common Crawl - ইন্টারনেটের কপি | https://commoncrawl.org
+
+## ৫০২. আমার স্বদেশি ব্রাউজার
+- Amar Swadeshe Browser | আমার স্বদেশি ব্রাউজার
+- Aether.com
+- Bmail
+- আমার মেপ
+- বাঘ সার্চ | Bagh Search | https://bagh-search.edgeone.one
+
+## ৫০৩. বাংলাদেশি অ্যাপ {shop}
+# bKash, Nagad আগের সেকশনে (বিকাশ, নগদ) আগে থেকেই আছে — একই নামে দুই ধরন হলে কার্ড সংঘর্ষ করে, তাই এখানে বাদ
+- Rocket
+- Pathao
+- Foodpanda BD
+- Chaldal
+- Sheba.xyz
+- 10 Minute School
+- Shikho
+- Rokomari
+- MyGP
+- My Robi
+- My Airtel
+- Banglalink App
+- Daraz BD
+- Evaly
+- PriyoShop
+- Boi Mela
+- Bhojon
+- Toffee
+- Bongo
+- Chorki
+
+## ৫০৪. বাংলাদেশি গেম {shop}
+- Zero Hour
+- Agontuk
+- Annihilation
+- Heroes of 71
+- Heroes of 71 Mukti Camp
+- Dhaka Racing
+- Battle Rage
+- Sketch Journey
+- 2170
+- Ludo Club
+- Tiny Cricket
+- Ball Jump
+- Tap Tap Ants
+- Mukti Camp
+- Juddho 71
+- Adommo Ekattor
+- Massive Juddho 71
+- Battle of 71
+- Project JudgemeAI
+
+## ৫০৫. রিয়েল সিমুলেটর - বাস / ট্রাক / ট্রেন / CNG {shop}
+# Ghost Interactive: Bus Simulator Bangladesh, BSBD Local Service, Truck Simulator Bangladesh, Endless Dhaka · Rahamat Studio: Train Simulator Bangladesh · Stroyed Studio: CNG Simulator Bangladesh, Bus Driving Bangladesh Leak BD
+- Bus Simulator Bangladesh
+- BSBD Local Service
+- Truck Simulator Bangladesh
+- Endless Dhaka
+- Train Simulator Bangladesh
+- CNG Simulator Bangladesh
+- Bus Driving Bangladesh Leak BD
+
+## ৫০৬. রিয়েল বাংলা AI
+# Kagoj.ai — সরকারের বানানো, বাংলার প্রথম AI প্ল্যাটফর্ম · RexiO — SpritEX, বাংলাদেশি AI, বাংলা + Banglish বোঝে · Nabik AI — দোকানের জন্য বাংলা AI · LazyChat — কাস্টমার সার্ভিস AI
+- Kagoj.ai
+- RexiO
+- Nabik AI
+- LazyChat
+
+## ৫০৭. নতুন অ্যাপ {shop}
+# Toffee = বাংলালিংকের টিভি/ভিডিও · Priyo = নিউজ/সোশ্যাল · Kormo = চাকরি · Moner Bondhu = মেন্টাল হেলথ · Praava Health = হাসপাতাল
+- Hoichoi BD
+- T-Sports App
+- CricFrenzy
+- Bongo Music
+- Goonj
+- Shadhin Music
+- Boi
+- Kotha
+- Priyo
+- Dhaka FM App
+- Radio Foorti App
+- BDTickets
+- TicketWala
+- OBHAI
+- Cholo
+- DeshTutor
+- Kormo
+- Moner Bondhu
+- Praava Health
+
+## ৫০৮. নতুন গেম {shop}
+# Ora 11 Jon = মুক্তিযুদ্ধের FPS · Mina Game = UNICEF + Riseup Labs · Treasure Island = Riseup Labs + Robi
+- Ora 11 Jon
+- Mina Game
+- Treasure Island
+- VR War 71
+- Fantasy Cricket
