@@ -2,179 +2,55 @@ name: BaghSpider
 
 on:
   push:
-    branches: [ main ]
-    paths:
-      - 'BaghSearch_v76.zip'
-      - '.github/workflows/crawl.yml'
+    branches: [main]
+    paths: ['BaghSearch_v*.zip', '.github/workflows/crawl.yml']
   schedule:
-    - cron: '0 3 * * *'
+    - cron: '0 3 * * *'   # বাংলাদেশ সময় সকাল ৯টা
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency: baghspider
+
 jobs:
-  unpack-and-crawl:
+  crawl:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     env:
       PIPI_DATA: ${{ github.workspace }}/PIPI_DATA
       EXPORT_LIMIT: '10000'
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Restore PIPI_DATA cache
-        uses: actions/cache@v4
+      - uses: actions/cache@v4
         with:
           path: PIPI_DATA
           key: pipi-data-${{ github.run_id }}
-          restore-keys: |
-            pipi-data-
+          restore-keys: pipi-data-
 
-      - name: Unpack BaghSearch_v76.zip with smart db/media merge
-        if: hashFiles('BaghSearch_v76.zip') != ''
+      - name: Unpack, crawl, save
         run: |
-          set -e
-          mkdir -p /tmp/zip_extract /tmp/prev_snap
-          cp -f bagh_index.db /tmp/prev_snap/bagh_index.db 2>/dev/null || true
-          cp -f media.json /tmp/prev_snap/media.json 2>/dev/null || true
-          unzip -o BaghSearch_v76.zip -d /tmp/zip_extract
-          python3 - <<'PY'
-          import json, os, shutil, sqlite3
+          count() { python3 -c 'import sys,json; f=sys.argv[1]; print(len(json.load(open(f))) if f.endswith(".json") else sum(1 for _ in open(f,encoding="utf-8")))' "$1" 2>/dev/null || echo 0; }
+          snap() { mkdir -p /tmp/old; cp bagh_index.db media.json /tmp/old/; }
+          # নতুন ফাইল ১০%-এর বেশি ছোট হলে আগেরটা রাখে
+          keep() { for f in bagh_index.db media.json; do if [ "$(count $f)" -lt "$(( $(count /tmp/old/$f) * 9 / 10 ))" ]; then cp /tmp/old/$f $f; fi; done; }
 
-          src = '/tmp/zip_extract'
-          dst = '.'
-
-          def db_count(path):
-              if not os.path.exists(path):
-                  return -1
-              try:
-                  conn = sqlite3.connect(path)
-                  cur = conn.cursor()
-                  tables = [r[0] for r in cur.execute("SELECT name FROM sqlite_master WHERE type='table'")]
-                  total = 0
-                  for t in tables:
-                      if t.startswith('sqlite_'):
-                          continue
-                      try:
-                          total += cur.execute(f"SELECT COUNT(*) FROM [{t}]").fetchone()[0]
-                      except Exception:
-                          pass
-                  conn.close()
-                  return total
-              except Exception:
-                  return -1
-
-          def media_count(path):
-              if not os.path.exists(path):
-                  return -1
-              try:
-                  with open(path, 'r', encoding='utf-8') as f:
-                      data = json.load(f)
-                  if isinstance(data, list):
-                      return len(data)
-                  if isinstance(data, dict):
-                      for k in ('items', 'media', 'results', 'data'):
-                          if isinstance(data.get(k), list):
-                              return len(data[k])
-                      return len(data)
-                  return -1
-              except Exception:
-                  return -1
-
-          prev_db = os.path.join('/tmp/prev_snap', 'bagh_index.db')
-          zip_db = os.path.join(src, 'bagh_index.db')
-          keep_prev_db = os.path.exists(prev_db) and os.path.exists(zip_db) and db_count(prev_db) > db_count(zip_db)
-
-          prev_media = os.path.join('/tmp/prev_snap', 'media.json')
-          zip_media = os.path.join(src, 'media.json')
-          keep_prev_media = os.path.exists(prev_media) and os.path.exists(zip_media) and media_count(prev_media) > media_count(zip_media)
-
-          for root, _, files in os.walk(src):
-              for fn in files:
-                  full = os.path.join(root, fn)
-                  rel = os.path.relpath(full, src)
-                  out = os.path.join(dst, rel)
-                  os.makedirs(os.path.dirname(out), exist_ok=True)
-                  if rel == 'bagh_index.db' and keep_prev_db:
-                      shutil.copy2(prev_db, out)
-                  elif rel == 'media.json' and keep_prev_media:
-                      shutil.copy2(prev_media, out)
-                  else:
-                      shutil.copy2(full, out)
-          PY
-          rm -f BaghSearch_v76.zip
-
-      - name: Run crawler with graceful timeout
-        run: |
-          mkdir -p "$PIPI_DATA" crawler
-          cp -f bagh_index.db "$PIPI_DATA/bagh_index.db" 2>/dev/null || true
-          cp -f media.json "$PIPI_DATA/media.json" 2>/dev/null || true
-          cp -f bagh_index.db /tmp/before_crawl_db 2>/dev/null || true
-          cp -f media.json /tmp/before_crawl_media 2>/dev/null || true
-
-          if [ -f crawler/pipilika.py ]; then
-            (cd crawler && timeout -s INT 25m python3 pipilika.py once) || true
+          rm -rf github BaghSearch_v56.zip   # পুরোনো, অকেজো ফাইল
+          z=$(ls BaghSearch_v*.zip 2>/dev/null | sort -V | tail -1)
+          v=${z#BaghSearch_v}; v=${v%.zip}
+          if [ -n "$z" ] && [ "$v" -ge 76 ]; then
+            snap; unzip -o "$z"; keep; rm -f BaghSearch_v*.zip
           fi
 
-          cp -f "$PIPI_DATA/bagh_index.db" bagh_index.db 2>/dev/null || true
-          cp -f "$PIPI_DATA/media.json" media.json 2>/dev/null || true
+          snap
+          (cd crawler && timeout -s INT 25m python3 pipilika.py once) || [ $? -eq 124 ]
+          keep
+          echo "পেজ: $(count /tmp/old/bagh_index.db) -> $(count bagh_index.db)"
 
-          python3 - <<'PY'
-          import json, os, shutil, sqlite3
-
-          def db_count(path):
-              if not os.path.exists(path):
-                  return -1
-              try:
-                  conn = sqlite3.connect(path)
-                  cur = conn.cursor()
-                  tables = [r[0] for r in cur.execute("SELECT name FROM sqlite_master WHERE type='table'")]
-                  total = 0
-                  for t in tables:
-                      if t.startswith('sqlite_'):
-                          continue
-                      try:
-                          total += cur.execute(f"SELECT COUNT(*) FROM [{t}]").fetchone()[0]
-                      except Exception:
-                          pass
-                  conn.close()
-                  return total
-              except Exception:
-                  return -1
-
-          def media_count(path):
-              if not os.path.exists(path):
-                  return -1
-              try:
-                  with open(path, 'r', encoding='utf-8') as f:
-                      data = json.load(f)
-                  if isinstance(data, list):
-                      return len(data)
-                  if isinstance(data, dict):
-                      for k in ('items', 'media', 'results', 'data'):
-                          if isinstance(data.get(k), list):
-                              return len(data[k])
-                      return len(data)
-                  return -1
-              except Exception:
-                  return -1
-
-          if os.path.exists('/tmp/before_crawl_db') and os.path.exists('bagh_index.db'):
-              if db_count('bagh_index.db') < db_count('/tmp/before_crawl_db'):
-                  shutil.copy2('/tmp/before_crawl_db', 'bagh_index.db')
-
-          if os.path.exists('/tmp/before_crawl_media') and os.path.exists('media.json'):
-              if media_count('media.json') < media_count('/tmp/before_crawl_media'):
-                  shutil.copy2('/tmp/before_crawl_media', 'media.json')
-          PY
-
-      - name: Commit changes if any
+      - name: Commit
         run: |
-          git config user.name "baghbot"
-          git config user.email "baghbot@users.noreply.github.com"
+          git config user.name baghbot
+          git config user.email baghbot@users.noreply.github.com
           git add -A -- ':!PIPI_DATA'
-          if ! git diff --staged --quiet; then
-            git commit -m "unpack v76 and crawl update"
-            git push
-          fi
+          git diff --staged --quiet || { git commit -m "crawl update"; git push; }
